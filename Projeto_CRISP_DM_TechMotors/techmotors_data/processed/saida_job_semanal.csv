@@ -1,0 +1,251 @@
+idCliente,uid,planoFidelidade,planoOficina,perfil,pacote_recomendado,prob_noshow,alerta_confirmacao
+94,ef8e1d8e41,clube_tech,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4116,Fluxo normal
+234,5354a8a8ce,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5977,Enviar confirmação ativa WhatsApp
+23,8419584b8a,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1103,Fluxo normal
+107,45b81ee86e,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6463,Enviar confirmação ativa WhatsApp
+219,254800aad0,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2904,Fluxo normal
+137,77bfc3e3fe,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2611,Fluxo normal
+65,8dd3d737a0,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.7265,Enviar confirmação ativa WhatsApp
+5,9562aa73ee,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0838,Fluxo normal
+68,a00faa53e8,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.6062,Enviar confirmação ativa WhatsApp
+57,fab36c607d,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0615,Fluxo normal
+28,2594208571,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6138,Enviar confirmação ativa WhatsApp
+211,bb933110da,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.427,Fluxo normal
+194,bc1e85e447,clube_tech,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3538,Fluxo normal
+97,4d86e863d3,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7764,Enviar confirmação ativa WhatsApp
+138,c506901bc2,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3229,Fluxo normal
+47,18fed1bc82,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0573,Fluxo normal
+75,6246f2f8d9,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4022,Fluxo normal
+163,03785e5b83,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4197,Fluxo normal
+201,0b58505be2,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2489,Fluxo normal
+34,2cdae2a1d8,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8576,Enviar confirmação ativa WhatsApp
+215,053b9f6513,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4348,Fluxo normal
+181,c2932a4ac9,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0759,Fluxo normal
+96,ec4c4904d4,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5659,Enviar confirmação ativa WhatsApp
+136,bed898058c,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0594,Fluxo normal
+183,73b8df7eb8,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4608,Fluxo normal
+224,f25b073db1,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.342,Fluxo normal
+18,c951cefa00,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.256,Fluxo normal
+190,617eafb9d3,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3785,Fluxo normal
+83,1b14ad6348,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0823,Fluxo normal
+213,9f92b26db4,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7988,Enviar confirmação ativa WhatsApp
+99,2a0ba76f31,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0825,Fluxo normal
+132,773f6e9daa,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.5007,Enviar confirmação ativa WhatsApp
+140,2e5b9a5905,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.755,Enviar confirmação ativa WhatsApp
+197,1063bf342c,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2322,Fluxo normal
+109,3ede127192,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0834,Fluxo normal
+63,7ae7bc919b,clube_tech,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.5375,Enviar confirmação ativa WhatsApp
+173,1c497bb471,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6494,Enviar confirmação ativa WhatsApp
+142,f9679947c0,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0938,Fluxo normal
+238,c49c6ec52b,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4524,Fluxo normal
+25,ca6b2e6f11,clube_tech,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6945,Enviar confirmação ativa WhatsApp
+186,523714858a,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.6648,Enviar confirmação ativa WhatsApp
+110,e21db13953,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1355,Fluxo normal
+16,1efb10d9ba,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.058,Fluxo normal
+155,ac4d9d47cb,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8231,Enviar confirmação ativa WhatsApp
+212,086c5634ec,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2014,Fluxo normal
+165,d17d97f62c,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0409,Fluxo normal
+153,26d214007d,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4132,Fluxo normal
+121,23eb889b55,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.2756,Fluxo normal
+31,7aed4f7c9c,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.8152,Enviar confirmação ativa WhatsApp
+180,644dce1ac0,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4416,Fluxo normal
+250,33bc0494d0,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.3226,Fluxo normal
+168,70b95bf325,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3776,Fluxo normal
+71,d1a77cc3e2,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.3076,Fluxo normal
+98,56408b47a2,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2821,Fluxo normal
+196,fe8aa843db,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0457,Fluxo normal
+66,3cca896f2f,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1836,Fluxo normal
+208,2787305f79,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.446,Fluxo normal
+227,a4ca987dd2,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4376,Fluxo normal
+207,a819a9ee43,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0748,Fluxo normal
+116,bd96bffa6d,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4911,Fluxo normal
+104,2d325c7df9,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.2238,Fluxo normal
+237,8a64c405b7,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4502,Fluxo normal
+230,bc9750b30d,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1435,Fluxo normal
+67,a9be7f4791,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6264,Enviar confirmação ativa WhatsApp
+210,1e4a06d425,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6133,Enviar confirmação ativa WhatsApp
+14,60936fd833,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0367,Fluxo normal
+73,68affbd879,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0649,Fluxo normal
+236,01aba78b35,clube_tech,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3945,Fluxo normal
+38,58164cb2ed,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3025,Fluxo normal
+30,c4702a5447,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0929,Fluxo normal
+249,3b1bbb8b0f,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7153,Enviar confirmação ativa WhatsApp
+11,e30052b477,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0793,Fluxo normal
+148,b47ea48c60,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7137,Enviar confirmação ativa WhatsApp
+52,e46b9c41d2,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4514,Fluxo normal
+122,9e9c478784,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4471,Fluxo normal
+70,475ba6da16,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.923,Enviar confirmação ativa WhatsApp
+191,56493125ee,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6414,Enviar confirmação ativa WhatsApp
+4,013de38b7a,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7185,Enviar confirmação ativa WhatsApp
+15,ec1a88d567,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6953,Enviar confirmação ativa WhatsApp
+77,d34a2697a9,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.5183,Enviar confirmação ativa WhatsApp
+113,664bd436a6,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4423,Fluxo normal
+231,bf73efd016,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.2739,Fluxo normal
+169,ef508ebb03,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0982,Fluxo normal
+79,f63068de60,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.2032,Fluxo normal
+24,8e9c255456,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.5681,Enviar confirmação ativa WhatsApp
+6,4dcc5bb427,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3709,Fluxo normal
+226,49c987785c,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0654,Fluxo normal
+150,a23e126e17,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3266,Fluxo normal
+7,3eda9a6310,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.5912,Enviar confirmação ativa WhatsApp
+189,010f73aaba,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2843,Fluxo normal
+88,545558fb45,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4023,Fluxo normal
+174,26f700c1f0,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.7158,Enviar confirmação ativa WhatsApp
+49,96fcc05513,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1338,Fluxo normal
+152,38519ef38f,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.7036,Enviar confirmação ativa WhatsApp
+128,7c0a8158fc,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1867,Fluxo normal
+33,528e0bf332,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0586,Fluxo normal
+46,2c6b2ce5a6,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3784,Fluxo normal
+10,9d981ad734,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3265,Fluxo normal
+27,a890a869f3,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0879,Fluxo normal
+243,543d13c26c,clube_tech,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7374,Enviar confirmação ativa WhatsApp
+112,2843bb26ed,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0958,Fluxo normal
+202,4a33ac1061,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.112,Fluxo normal
+172,70b032e1be,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0931,Fluxo normal
+135,3fb4130af4,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4549,Fluxo normal
+36,2ffc041799,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.3211,Fluxo normal
+48,beb7f88e3e,clube_tech,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4783,Fluxo normal
+241,34ce62518a,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4007,Fluxo normal
+62,381296fa73,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0722,Fluxo normal
+139,e50cb8ed1d,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6357,Enviar confirmação ativa WhatsApp
+101,d79bc1ab77,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3992,Fluxo normal
+13,aac1e77868,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.9089,Enviar confirmação ativa WhatsApp
+209,8a5ae356db,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0859,Fluxo normal
+100,41e8723dea,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0615,Fluxo normal
+90,6ee5029b07,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6491,Enviar confirmação ativa WhatsApp
+225,ae9ff7097f,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6431,Enviar confirmação ativa WhatsApp
+192,5ca9658b36,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.453,Fluxo normal
+170,5722d6d02c,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.494,Fluxo normal
+106,c9c1328f7b,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4802,Fluxo normal
+144,1c6428c4c7,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.7094,Enviar confirmação ativa WhatsApp
+158,11356976a5,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.809,Enviar confirmação ativa WhatsApp
+45,e3208b078c,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4563,Fluxo normal
+118,6407d06076,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0563,Fluxo normal
+123,94e38467a5,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4166,Fluxo normal
+229,e1ca7bd44a,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.9103,Enviar confirmação ativa WhatsApp
+92,2f8e41dd21,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2717,Fluxo normal
+105,e7f698be3f,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8161,Enviar confirmação ativa WhatsApp
+51,b8e02a70e3,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7771,Enviar confirmação ativa WhatsApp
+40,6aec6b80b2,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3603,Fluxo normal
+149,eeb32ec945,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.2524,Fluxo normal
+80,2d12f5d8aa,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.5626,Enviar confirmação ativa WhatsApp
+87,e069a7364a,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5045,Enviar confirmação ativa WhatsApp
+21,7449fabcc0,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3685,Fluxo normal
+157,434abf5618,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7065,Enviar confirmação ativa WhatsApp
+248,8ddd0406ff,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4017,Fluxo normal
+43,d4c97b11f8,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0699,Fluxo normal
+133,1634502348,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4307,Fluxo normal
+120,a7482adffd,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3078,Fluxo normal
+50,54896669ae,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1257,Fluxo normal
+187,8f3d9ba6b2,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.5203,Enviar confirmação ativa WhatsApp
+154,c3803f0fe6,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3666,Fluxo normal
+195,57290675f4,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4188,Fluxo normal
+200,3087c0ac2b,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.9144,Enviar confirmação ativa WhatsApp
+127,917808ba8e,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7022,Enviar confirmação ativa WhatsApp
+9,d4a566aeed,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2639,Fluxo normal
+85,f68ce0f3bf,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1209,Fluxo normal
+3,2ec8cff73b,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5994,Enviar confirmação ativa WhatsApp
+17,59a67042b1,padrao,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.463,Fluxo normal
+41,ea25541d9e,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0867,Fluxo normal
+247,bdcb20177c,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1921,Fluxo normal
+55,95da882b65,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2694,Fluxo normal
+167,99a845e420,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.2875,Fluxo normal
+82,6e3f873eca,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1258,Fluxo normal
+214,a962bd3abe,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6694,Enviar confirmação ativa WhatsApp
+76,c914c07aad,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.295,Fluxo normal
+143,d37bf620b9,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7467,Enviar confirmação ativa WhatsApp
+60,f92a664f8a,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0425,Fluxo normal
+221,5768c464d3,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2554,Fluxo normal
+141,ebc7321452,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.3487,Fluxo normal
+162,c153ecd3a0,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7637,Enviar confirmação ativa WhatsApp
+81,20ecd714da,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.436,Fluxo normal
+29,039102c2dd,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3094,Fluxo normal
+232,2c231b75a8,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.8167,Enviar confirmação ativa WhatsApp
+19,7672649886,clube_tech,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5215,Enviar confirmação ativa WhatsApp
+64,709295ed51,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0854,Fluxo normal
+244,528303241b,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4541,Fluxo normal
+131,f92b49573f,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4131,Fluxo normal
+74,60ba40f490,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7983,Enviar confirmação ativa WhatsApp
+179,66cb39601c,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7035,Enviar confirmação ativa WhatsApp
+159,2228f0b3a9,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6445,Enviar confirmação ativa WhatsApp
+239,2750be3f14,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6164,Enviar confirmação ativa WhatsApp
+42,eecfefad3a,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4286,Fluxo normal
+228,7d87832177,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0526,Fluxo normal
+89,7a18aad68a,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8045,Enviar confirmação ativa WhatsApp
+222,243cd25ac5,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.7734,Enviar confirmação ativa WhatsApp
+156,05db01516d,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1877,Fluxo normal
+205,e5f6a08c22,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2913,Fluxo normal
+233,d25c4da8e7,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6557,Enviar confirmação ativa WhatsApp
+220,677ddc64c5,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.5873,Enviar confirmação ativa WhatsApp
+111,15eba27200,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4198,Fluxo normal
+69,eeb867d4d6,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3877,Fluxo normal
+54,bcc4c6e7ca,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.5395,Enviar confirmação ativa WhatsApp
+72,cfea95be9e,padrao,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4256,Fluxo normal
+147,fb25d7cac7,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.305,Fluxo normal
+95,5693cfeac8,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.3908,Fluxo normal
+78,6f31937da6,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1078,Fluxo normal
+37,639578d5ba,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0894,Fluxo normal
+117,020c30c6d8,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.5099,Enviar confirmação ativa WhatsApp
+160,38c83f05e7,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.8112,Enviar confirmação ativa WhatsApp
+53,b9f1406174,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7154,Enviar confirmação ativa WhatsApp
+145,07b88269a1,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6213,Enviar confirmação ativa WhatsApp
+199,d5bc5c6899,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4636,Fluxo normal
+164,5ed59b601b,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1477,Fluxo normal
+193,ca1778e891,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.5297,Enviar confirmação ativa WhatsApp
+114,c5c16185d9,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7874,Enviar confirmação ativa WhatsApp
+61,a0b2987355,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6429,Enviar confirmação ativa WhatsApp
+22,c261a6e521,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3532,Fluxo normal
+171,1321dd9327,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1668,Fluxo normal
+218,b058e14c83,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.8284,Enviar confirmação ativa WhatsApp
+175,44b37098de,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2315,Fluxo normal
+108,80b33530f5,clube_tech,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.3835,Fluxo normal
+102,d644312159,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5835,Enviar confirmação ativa WhatsApp
+93,2a8a69159f,padrao,basico,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4319,Fluxo normal
+129,066bc749b7,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1083,Fluxo normal
+91,d43cb10aa0,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.2002,Fluxo normal
+8,826bc1d9e2,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8509,Enviar confirmação ativa WhatsApp
+125,e02d035b61,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4404,Fluxo normal
+115,00aa2c926a,clube_tech,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5179,Enviar confirmação ativa WhatsApp
+2,680d8f1b15,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8056,Enviar confirmação ativa WhatsApp
+204,b2db317f42,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8782,Enviar confirmação ativa WhatsApp
+246,87f336cee9,clube_tech,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.1815,Fluxo normal
+58,d7f14b4330,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0884,Fluxo normal
+86,2c095311a2,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0632,Fluxo normal
+134,f9585bb908,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.5818,Enviar confirmação ativa WhatsApp
+124,3264edbd4c,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1048,Fluxo normal
+177,5918e54710,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.3261,Fluxo normal
+178,c7d5e00b12,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.326,Fluxo normal
+182,ada61cd954,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.339,Fluxo normal
+44,0fd143f854,clube_tech,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4508,Fluxo normal
+166,8f29f0ab72,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.4369,Fluxo normal
+151,dcb3217ff9,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.381,Fluxo normal
+185,d6b92420f5,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.6572,Enviar confirmação ativa WhatsApp
+184,911a7b49c5,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.714,Enviar confirmação ativa WhatsApp
+223,164fbb9dd6,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4467,Fluxo normal
+39,a81cc8bc47,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.6394,Enviar confirmação ativa WhatsApp
+245,eca8adc646,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3161,Fluxo normal
+56,2a67b5348b,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.724,Enviar confirmação ativa WhatsApp
+130,f6d944fbd0,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4317,Fluxo normal
+203,92c125ffd3,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0443,Fluxo normal
+126,885947d690,padrao,basico,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.2364,Fluxo normal
+217,b38f097e51,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0734,Fluxo normal
+216,23736b7bd6,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0944,Fluxo normal
+26,827e5b9211,clube_tech,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7687,Enviar confirmação ativa WhatsApp
+242,88e0c74861,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8109,Enviar confirmação ativa WhatsApp
+188,1d698dd21d,padrao,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.4103,Fluxo normal
+12,9c3d69563d,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7416,Enviar confirmação ativa WhatsApp
+240,e94c75aec4,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1941,Fluxo normal
+206,35a54ae969,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.5004,Enviar confirmação ativa WhatsApp
+176,1cf6c918a2,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0634,Fluxo normal
+235,12d6ee3aab,clube_tech,pro,Uso Moderado,Pacote Manutenção Preventiva Intermediária (Óleo + Alinhamento),0.1228,Fluxo normal
+146,e3c99ae5e8,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.5284,Enviar confirmação ativa WhatsApp
+103,7901dd81a7,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3231,Fluxo normal
+161,d46cc085b9,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.4071,Fluxo normal
+59,5ee71b5651,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1819,Fluxo normal
+198,875b7c6208,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8901,Enviar confirmação ativa WhatsApp
+35,e8b2fa426b,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.8452,Enviar confirmação ativa WhatsApp
+119,2ae1db056b,padrao,pro,Corretivo / Alta Km,Pacote Diagnóstico Completo + Revisão de Freios/Suspensão,0.7267,Enviar confirmação ativa WhatsApp
+1,8581dcbd5d,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.1177,Fluxo normal
+20,8b32436dc6,clube_tech,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.0781,Fluxo normal
+84,d992be54e0,padrao,pro,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.2126,Fluxo normal
+32,567710650a,clube_tech,basico,Preventivo / Clube Tech,Pacote Revisão Programada + Check-up 10k km,0.3166,Fluxo normal

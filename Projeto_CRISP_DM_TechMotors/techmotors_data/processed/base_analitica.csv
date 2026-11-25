@@ -1,0 +1,989 @@
+idCliente,idOficina,idTipoServico,idCanal,dataAgendamento,diasAntecedencia,valorEstimado,confirmouWhatsapp,faltasAnteriores,noShow,idade,planoFidelidade,anoVeiculo,kmAtual,pontuacaoFidelidade,nomeOficina,regiao,capacidadeBoxes,planoOficina,tipoServico,categoriaManutencao,valorBase,canal,uid,idadeVeiculo,mes,ehPreventiva,ehClube,ehOficinaPro
+77,6,4,1,2026-01-02,12,1681.64,0,0,0,38,padrao,2012,104860,121,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,App TechMotors,d34a2697a9,14,2026-01,0,0,0
+231,6,4,1,2026-01-17,17,1686.23,1,0,0,67,padrao,2015,124757,96,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,App TechMotors,bf73efd016,11,2026-01,0,0,0
+45,6,4,1,2026-10-23,5,963.78,0,1,0,26,clube_tech,2021,49259,474,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,App TechMotors,e3208b078c,5,2026-10,0,1,0
+122,6,4,1,2026-05-16,8,1978.72,0,3,0,40,padrao,2011,144376,39,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,App TechMotors,9e9c478784,15,2026-05,0,0,0
+114,6,4,1,2026-12-09,18,1905.79,0,1,0,58,padrao,2016,153656,200,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,App TechMotors,c5c16185d9,10,2026-12,0,0,0
+109,6,4,1,2026-06-05,6,949.93,0,0,0,38,clube_tech,2023,56243,474,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,App TechMotors,3ede127192,3,2026-06,0,1,0
+6,2,4,1,2026-01-13,6,1032.82,1,0,0,64,clube_tech,2024,52111,488,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,4dcc5bb427,2,2026-01,0,1,1
+41,2,4,1,2026-06-25,11,913.47,0,0,0,46,clube_tech,2021,33352,735,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,ea25541d9e,5,2026-06,0,1,1
+177,2,4,1,2026-02-24,5,1266.86,0,0,0,29,padrao,2015,79911,267,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,5918e54710,11,2026-02,0,0,1
+233,2,4,1,2026-12-02,12,1405.82,0,0,1,50,padrao,2020,83197,422,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,d25c4da8e7,6,2026-12,0,0,1
+93,2,4,1,2026-11-04,15,1702.83,0,0,1,64,padrao,2010,101254,170,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,2a8a69159f,16,2026-11,0,0,1
+44,2,4,1,2026-04-29,13,1245.08,0,0,1,28,clube_tech,2011,149098,130,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,0fd143f854,15,2026-04,0,1,1
+235,2,4,1,2026-05-03,6,980.3,0,0,1,24,clube_tech,2026,64997,454,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,12d6ee3aab,0,2026-05,0,1,1
+11,2,4,1,2026-08-16,3,812.83,1,0,0,43,clube_tech,2020,43289,791,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,e30052b477,6,2026-08,0,1,1
+92,2,4,1,2026-07-24,10,1226.49,0,1,1,55,padrao,2019,59388,384,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,2f8e41dd21,7,2026-07,0,0,1
+141,2,4,1,2026-10-29,6,1521.09,1,0,0,51,padrao,2014,95922,183,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,ebc7321452,12,2026-10,0,0,1
+53,2,4,1,2026-12-07,4,2069.8,0,2,0,29,padrao,2008,178285,164,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,App TechMotors,b9f1406174,18,2026-12,0,0,1
+178,8,4,1,2026-12-21,5,926.69,0,0,0,67,clube_tech,2021,24175,901,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,App TechMotors,c7d5e00b12,5,2026-12,0,1,0
+197,4,4,1,2026-07-23,2,1425.57,1,0,0,57,padrao,2016,98276,328,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,1063bf342c,10,2026-07,0,0,1
+163,4,4,1,2026-02-19,11,1285.95,0,0,1,64,padrao,2019,64097,335,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,03785e5b83,7,2026-02,0,0,1
+89,4,4,1,2026-11-29,18,1999.12,0,0,1,54,padrao,2015,137318,49,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,7a18aad68a,11,2026-11,0,0,1
+74,4,4,1,2026-11-26,14,1767.78,0,2,1,47,padrao,2016,115309,78,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,60ba40f490,10,2026-11,0,0,1
+114,4,4,1,2026-12-10,6,1424.1999999999998,0,1,1,58,padrao,2016,153656,200,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,c5c16185d9,10,2026-12,0,0,1
+75,4,4,1,2026-04-05,5,1309.53,0,0,1,34,padrao,2014,63017,284,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,6246f2f8d9,12,2026-04,0,0,1
+121,4,4,1,2026-05-09,10,1535.4,0,1,0,65,padrao,2012,101469,173,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,23eb889b55,14,2026-05,0,0,1
+178,4,4,1,2026-12-21,4,767.87,1,0,0,67,clube_tech,2021,24175,901,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,c7d5e00b12,5,2026-12,0,1,1
+92,4,4,1,2026-06-25,6,1246.68,1,1,0,55,padrao,2019,59388,384,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,2f8e41dd21,7,2026-06,0,0,1
+140,4,4,1,2026-07-23,3,2133.27,0,1,1,63,padrao,2011,175910,130,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,2e5b9a5905,15,2026-07,0,0,1
+173,4,4,1,2026-07-26,5,1337.81,0,0,0,54,padrao,2020,71399,357,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,App TechMotors,1c497bb471,6,2026-07,0,0,1
+246,5,4,1,2026-07-06,16,1212.23,0,1,0,66,clube_tech,2010,114129,86,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,App TechMotors,87f336cee9,16,2026-07,0,1,0
+96,5,4,1,2026-01-12,12,1369.44,0,0,0,48,padrao,2018,73732,301,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,App TechMotors,ec4c4904d4,8,2026-01,0,0,0
+105,5,4,1,2026-07-11,12,2001.28,0,0,0,24,padrao,2014,179717,126,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,App TechMotors,e7f698be3f,12,2026-07,0,0,0
+140,5,4,1,2026-05-20,20,2013.21,0,0,1,63,padrao,2011,175910,130,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,App TechMotors,2e5b9a5905,15,2026-05,0,0,0
+241,3,4,1,2026-01-22,17,1798.15,1,0,0,46,padrao,2009,120931,189,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,34ce62518a,17,2026-01,0,0,1
+148,3,4,1,2026-09-18,3,1225.26,0,2,1,57,padrao,2015,59153,217,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,b47ea48c60,11,2026-09,0,0,1
+76,3,4,1,2026-02-03,16,1287.17,1,0,1,22,padrao,2018,85943,490,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,c914c07aad,8,2026-02,0,0,1
+160,3,4,1,2026-08-18,5,1402.11,0,2,1,48,padrao,2015,81368,307,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,38c83f05e7,11,2026-08,0,0,1
+229,3,4,1,2026-02-17,22,1786.08,1,0,1,45,padrao,2011,138001,56,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,e1ca7bd44a,15,2026-02,0,0,1
+74,3,4,1,2026-03-01,21,1670.44,0,0,1,47,padrao,2016,115309,78,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,60ba40f490,10,2026-03,0,0,1
+63,3,4,1,2026-07-09,7,1111.43,1,0,0,62,clube_tech,2008,133413,162,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,7ae7bc919b,18,2026-07,0,1,1
+117,3,4,1,2026-12-07,22,1991.58,1,2,0,61,padrao,2012,171323,171,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,020c30c6d8,14,2026-12,0,0,1
+158,3,4,1,2026-08-06,18,1756.48,0,1,1,47,padrao,2016,135738,82,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,11356976a5,10,2026-08,0,0,1
+158,3,4,1,2026-10-23,13,1764.1,0,2,1,47,padrao,2016,135738,82,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,App TechMotors,11356976a5,10,2026-10,0,0,1
+241,1,4,1,2026-01-06,12,1793.03,1,0,0,46,padrao,2009,120931,189,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,34ce62518a,17,2026-01,0,0,1
+222,1,4,1,2026-01-29,13,1331.87,1,1,0,60,padrao,2019,61371,208,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,243cd25ac5,7,2026-01,0,0,1
+179,1,4,1,2026-01-26,6,1640.09,0,0,0,42,padrao,2014,112327,26,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,66cb39601c,12,2026-01,0,0,1
+68,1,4,1,2026-02-05,8,1528.2,0,1,1,49,padrao,2012,99835,211,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,a00faa53e8,14,2026-02,0,0,1
+233,1,4,1,2026-03-01,16,1422.83,1,0,0,50,padrao,2020,83197,422,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,d25c4da8e7,6,2026-03,0,0,1
+111,1,4,1,2026-05-28,10,767.87,1,0,0,43,clube_tech,2020,24910,713,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,15eba27200,6,2026-05,0,1,1
+151,1,4,1,2026-12-21,9,1937.07,1,1,0,54,padrao,2015,122306,119,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,dcb3217ff9,11,2026-12,0,0,1
+134,1,4,1,2026-12-14,5,1414.77,1,2,0,35,padrao,2020,71965,581,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,App TechMotors,f9585bb908,6,2026-12,0,0,1
+79,7,4,1,2026-05-21,5,876.26,0,0,0,40,clube_tech,2019,60212,527,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,App TechMotors,f63068de60,7,2026-05,0,1,0
+166,7,4,1,2026-10-30,5,1591.57,0,1,0,28,padrao,2008,96759,160,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,App TechMotors,8f29f0ab72,18,2026-10,0,0,0
+117,7,4,1,2026-04-02,20,1424.1999999999998,0,0,0,61,padrao,2012,171323,171,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,App TechMotors,020c30c6d8,14,2026-04,0,0,0
+135,7,4,1,2026-05-13,10,1798.7,1,1,0,63,padrao,2016,138303,91,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,App TechMotors,3fb4130af4,10,2026-05,0,0,0
+119,6,6,1,2026-01-11,18,1474.83,0,0,0,27,padrao,2013,179471,198,Centro Automotivo Gama,Gama,4,basico,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,2ae1db056b,13,2026-01,0,0,0
+231,2,6,1,2026-07-09,15,988.075,0,0,1,67,padrao,2015,124757,96,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,bf73efd016,11,2026-07,0,0,1
+80,2,6,1,2026-11-01,3,553.69,0,0,0,22,clube_tech,2021,65932,654,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,2d12f5d8aa,5,2026-11,0,1,1
+2,2,6,1,2026-12-18,10,1104.4,0,1,0,39,padrao,2016,127745,73,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,680d8f1b15,10,2026-12,0,0,1
+13,2,6,1,2026-07-04,13,1538.28,0,1,1,58,padrao,2019,175135,72,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,aac1e77868,7,2026-07,0,0,1
+233,2,6,1,2026-09-20,6,1098.59,1,0,0,50,padrao,2020,83197,422,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,d25c4da8e7,6,2026-09,0,0,1
+122,2,6,1,2026-03-31,21,1372.53,0,1,1,40,padrao,2011,144376,39,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,9e9c478784,15,2026-03,0,0,1
+121,2,6,1,2026-04-15,14,1117.07,0,0,1,65,padrao,2012,101469,173,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,23eb889b55,14,2026-04,0,0,1
+35,2,6,1,2026-12-29,24,988.075,0,1,1,50,padrao,2009,152458,124,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,e8b2fa426b,17,2026-12,0,0,1
+58,2,6,1,2026-10-05,3,439.43,1,1,0,62,clube_tech,2025,64224,836,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,d7f14b4330,1,2026-10,0,1,1
+225,8,6,1,2026-03-17,6,407.63,0,1,1,60,clube_tech,2022,24676,514,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,ae9ff7097f,4,2026-03,0,1,0
+198,4,6,1,2026-12-28,15,1136.81,0,1,1,32,padrao,2011,119762,58,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,875b7c6208,15,2026-12,0,0,1
+179,4,6,1,2026-11-28,10,1039.17,0,0,1,42,padrao,2014,112327,26,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,66cb39601c,12,2026-11,0,0,1
+21,4,6,1,2026-01-29,3,614.88,1,0,1,61,padrao,2018,48343,368,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,7449fabcc0,8,2026-01,0,0,1
+21,4,6,1,2026-03-18,14,779.26,0,2,1,61,padrao,2018,48343,368,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,7449fabcc0,8,2026-03,0,0,1
+184,4,6,1,2026-12-22,20,954.15,0,0,1,58,padrao,2013,96279,156,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,911a7b49c5,13,2026-12,0,0,1
+121,4,6,1,2026-05-22,18,919.09,1,1,0,65,padrao,2012,101469,173,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,23eb889b55,14,2026-05,0,0,1
+247,4,6,1,2026-11-14,11,674.12,1,0,0,55,padrao,2021,52314,347,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,bdcb20177c,5,2026-11,0,0,1
+53,4,6,1,2026-12-04,18,1580.02,0,1,1,29,padrao,2008,178285,164,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,b9f1406174,18,2026-12,0,0,1
+127,5,6,1,2026-04-21,12,991.97,0,1,0,41,padrao,2008,96342,120,Box Guará Express,Guará,4,basico,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,917808ba8e,18,2026-04,0,0,0
+131,3,6,1,2026-10-01,7,1018.09,0,1,0,22,padrao,2021,81159,239,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,f92b49573f,5,2026-10,0,0,1
+22,3,6,1,2026-04-20,5,580.99,0,0,1,26,clube_tech,2024,68156,696,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,c261a6e521,2,2026-04,0,1,1
+74,3,6,1,2026-10-23,15,1163.51,0,1,1,47,padrao,2016,115309,78,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,60ba40f490,10,2026-10,0,0,1
+221,3,6,1,2026-03-07,15,929.58,0,0,1,34,padrao,2018,93543,275,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,5768c464d3,8,2026-03,0,0,1
+189,3,6,1,2026-10-01,17,625.53,1,1,1,64,clube_tech,2019,100961,208,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,010f73aaba,7,2026-10,0,1,1
+219,3,6,1,2026-05-06,9,680.97,1,1,0,25,padrao,2018,60317,389,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,254800aad0,8,2026-05,0,0,1
+128,3,6,1,2026-10-05,11,740.76,1,0,0,30,clube_tech,2015,121614,182,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,7c0a8158fc,11,2026-10,0,1,1
+242,1,6,1,2026-12-25,6,1400.11,0,3,1,61,padrao,2016,159772,158,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,88e0c74861,10,2026-12,0,0,1
+166,1,6,1,2026-06-07,5,1062.47,0,0,0,28,padrao,2008,96759,160,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,8f29f0ab72,18,2026-06,0,0,1
+184,1,6,1,2026-02-09,20,1120.14,1,0,0,58,padrao,2013,96279,156,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,911a7b49c5,13,2026-02,0,0,1
+26,1,6,1,2026-03-28,12,838.68,1,0,0,47,clube_tech,2012,157752,120,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,827e5b9211,14,2026-03,0,1,1
+13,1,6,1,2026-02-20,22,1538.1,0,0,1,58,padrao,2019,175135,72,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,aac1e77868,7,2026-02,0,0,1
+1,1,6,1,2026-04-28,1,446.62,1,0,1,42,clube_tech,2026,18102,610,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,8581dcbd5d,0,2026-04,0,1,1
+177,1,6,1,2026-12-21,11,880.72,1,1,0,29,padrao,2015,79911,267,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,5918e54710,11,2026-12,0,0,1
+243,1,6,1,2026-06-04,10,945.44,0,0,0,45,clube_tech,2013,175199,152,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,543d13c26c,13,2026-06,0,1,1
+54,1,6,1,2026-04-18,4,1223.79,0,0,1,46,padrao,2011,130909,178,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,bcc4c6e7ca,15,2026-04,0,0,1
+200,1,6,1,2026-11-08,20,1247.93,0,1,1,26,padrao,2015,116792,55,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,3087c0ac2b,11,2026-11,0,0,1
+134,1,6,1,2026-11-30,7,883.48,0,1,1,35,padrao,2020,71965,581,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,f9585bb908,6,2026-11,0,0,1
+113,7,6,1,2026-09-24,19,1579.08,1,1,0,47,padrao,2009,170703,78,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,664bd436a6,17,2026-09,0,0,0
+166,7,6,1,2026-06-07,9,984.18,0,0,0,28,padrao,2008,96759,160,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,App TechMotors,8f29f0ab72,18,2026-06,0,0,0
+164,6,1,1,2026-05-28,15,802.17,1,0,0,28,clube_tech,2014,91163,356,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,5ed59b601b,12,2026-05,1,1,0
+240,6,1,1,2026-12-26,11,783.03,1,0,0,24,clube_tech,2021,70331,478,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,e94c75aec4,5,2026-12,1,1,0
+59,6,1,1,2026-02-23,6,665.26,0,0,0,46,clube_tech,2019,29312,871,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,5ee71b5651,7,2026-02,1,1,0
+32,6,1,1,2026-05-18,1,728.1,0,0,0,56,clube_tech,2022,38144,866,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,567710650a,4,2026-05,1,1,0
+244,6,1,1,2026-11-25,9,639.5,0,1,0,39,clube_tech,2024,52996,765,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,528303241b,2,2026-11,1,1,0
+55,6,1,1,2026-11-17,8,1056.93,1,1,0,65,padrao,2019,71790,270,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,95da882b65,7,2026-11,1,0,0
+241,2,1,1,2026-10-13,8,1337.8,1,1,0,46,padrao,2009,120931,189,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,34ce62518a,17,2026-10,1,0,1
+15,2,1,1,2026-01-12,4,1055.77,0,0,1,53,padrao,2022,44093,496,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,ec1a88d567,4,2026-01,1,0,1
+209,2,1,1,2026-07-08,1,620.75,0,0,0,37,clube_tech,2024,17319,474,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,8a5ae356db,2,2026-07,1,1,1
+159,2,1,1,2026-01-14,3,734.76,0,0,1,47,clube_tech,2021,19973,835,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2228f0b3a9,5,2026-01,1,1,1
+159,2,1,1,2026-09-23,4,695.05,1,1,0,47,clube_tech,2021,19973,835,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2228f0b3a9,5,2026-09,1,1,1
+125,2,1,1,2026-10-18,4,839.0,1,0,0,27,clube_tech,2020,71383,459,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,e02d035b61,6,2026-10,1,1,1
+222,2,1,1,2026-01-20,11,1133.43,0,0,1,60,padrao,2019,61371,208,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,243cd25ac5,7,2026-01,1,0,1
+206,2,1,1,2026-01-22,2,710.14,1,0,0,38,clube_tech,2020,48408,760,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,35a54ae969,6,2026-01,1,1,1
+37,2,1,1,2026-10-22,10,1016.74,1,1,0,57,padrao,2020,50756,906,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,639578d5ba,6,2026-10,1,0,1
+156,2,1,1,2026-11-30,9,1227.15,1,0,0,67,padrao,2022,70549,920,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,05db01516d,4,2026-11,1,0,1
+90,2,1,1,2026-03-17,14,1178.46,1,0,0,38,padrao,2018,84811,317,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,6ee5029b07,8,2026-03,1,0,1
+7,2,1,1,2026-03-14,3,715.35,1,0,0,47,clube_tech,2021,62993,858,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,3eda9a6310,5,2026-03,1,1,1
+82,2,1,1,2026-03-17,17,733.13,0,0,0,52,clube_tech,2021,59489,429,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,6e3f873eca,5,2026-03,1,1,1
+169,2,1,1,2026-05-22,5,708.73,0,0,1,39,clube_tech,2019,50258,624,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,ef508ebb03,7,2026-05,1,1,1
+50,2,1,1,2026-11-07,10,654.02,1,2,0,31,clube_tech,2020,47307,850,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,54896669ae,6,2026-11,1,1,1
+149,2,1,1,2026-09-08,1,792.76,1,0,0,44,clube_tech,2025,61497,751,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,eeb32ec945,1,2026-09,1,1,1
+47,8,1,1,2026-01-31,8,695.42,0,0,0,66,clube_tech,2023,33545,635,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,App TechMotors,18fed1bc82,3,2026-01,1,1,0
+101,8,1,1,2026-08-11,10,693.7,0,0,0,38,clube_tech,2020,25568,457,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,App TechMotors,d79bc1ab77,6,2026-08,1,1,0
+243,8,1,1,2026-07-29,15,1087.28,0,0,0,45,clube_tech,2013,175199,152,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,App TechMotors,543d13c26c,13,2026-07,1,1,0
+211,4,1,1,2026-04-12,8,827.54,1,0,0,47,clube_tech,2020,72935,445,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,bb933110da,6,2026-04,1,1,1
+207,4,1,1,2026-09-03,8,777.99,1,1,1,33,clube_tech,2024,56623,665,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,a819a9ee43,2,2026-09,1,1,1
+72,4,1,1,2026-04-21,7,685.82,1,1,0,66,padrao,2023,13015,738,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,cfea95be9e,3,2026-04,1,0,1
+164,4,1,1,2026-12-09,8,814.58,1,0,0,28,clube_tech,2014,91163,356,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,5ed59b601b,12,2026-12,1,1,1
+242,4,1,1,2026-12-07,24,1646.0,0,2,1,61,padrao,2016,159772,158,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,88e0c74861,10,2026-12,1,0,1
+69,4,1,1,2026-01-09,4,687.77,1,0,0,38,clube_tech,2019,25216,950,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,eeb867d4d6,7,2026-01,1,1,1
+136,4,1,1,2026-05-17,8,710.6,1,0,0,35,clube_tech,2026,23954,574,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,bed898058c,0,2026-05,1,1,1
+249,4,1,1,2026-09-18,4,1718.14,0,2,0,48,padrao,2013,148947,26,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,3b1bbb8b0f,13,2026-09,1,0,1
+64,4,1,1,2026-01-20,2,674.36,1,0,0,24,clube_tech,2026,53430,890,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,709295ed51,0,2026-01,1,1,1
+64,4,1,1,2026-06-12,1,760.77,1,0,0,24,clube_tech,2026,53430,890,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,709295ed51,0,2026-06,1,1,1
+64,4,1,1,2026-10-14,7,787.28,0,0,1,24,clube_tech,2026,53430,890,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,709295ed51,0,2026-10,1,1,1
+60,4,1,1,2026-01-24,4,776.35,1,0,0,65,clube_tech,2023,34700,766,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,f92a664f8a,3,2026-01,1,1,1
+10,4,1,1,2026-10-06,13,1041.08,1,2,0,23,padrao,2021,55966,230,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,9d981ad734,5,2026-10,1,0,1
+228,4,1,1,2026-09-21,3,731.08,1,1,1,67,clube_tech,2025,47400,848,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,7d87832177,1,2026-09,1,1,1
+99,4,1,1,2026-02-26,3,759.82,1,1,0,35,clube_tech,2020,58892,860,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2a0ba76f31,6,2026-02,1,1,1
+118,4,1,1,2026-10-26,5,686.67,1,0,0,23,clube_tech,2022,26043,524,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,6407d06076,4,2026-10,1,1,1
+4,4,1,1,2026-06-27,5,1157.04,1,2,1,43,padrao,2020,80777,306,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,013de38b7a,6,2026-06,1,0,1
+175,4,1,1,2026-09-13,10,957.0,1,1,0,44,clube_tech,2016,108230,233,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,44b37098de,10,2026-09,1,1,1
+45,4,1,1,2026-04-24,4,711.74,1,1,0,26,clube_tech,2021,49259,474,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,e3208b078c,5,2026-04,1,1,1
+203,4,1,1,2026-05-28,3,849.77,1,0,0,64,clube_tech,2026,67337,474,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,92c125ffd3,0,2026-05,1,1,1
+103,4,1,1,2026-03-09,11,536.99,0,0,1,49,clube_tech,2025,14125,665,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,7901dd81a7,1,2026-03,1,1,1
+103,4,1,1,2026-09-16,6,616.66,1,1,1,49,clube_tech,2025,14125,665,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,7901dd81a7,1,2026-09,1,1,1
+49,4,1,1,2026-10-03,6,916.51,1,0,0,64,padrao,2016,51801,418,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,96fcc05513,10,2026-10,1,0,1
+139,4,1,1,2026-05-31,1,750.23,1,1,0,27,clube_tech,2024,39202,840,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,e50cb8ed1d,2,2026-05,1,1,1
+86,4,1,1,2026-12-19,6,609.15,1,0,0,58,clube_tech,2023,24173,515,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2c095311a2,3,2026-12,1,1,1
+75,4,1,1,2026-04-15,13,1142.57,0,1,1,34,padrao,2014,63017,284,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,6246f2f8d9,12,2026-04,1,0,1
+111,4,1,1,2026-10-15,4,623.35,0,1,1,43,clube_tech,2020,24910,713,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,15eba27200,6,2026-10,1,1,1
+145,4,1,1,2026-10-20,7,659.07,1,2,0,57,clube_tech,2023,18359,885,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,07b88269a1,3,2026-10,1,1,1
+124,4,1,1,2026-10-31,11,821.8,1,0,0,32,clube_tech,2025,51756,940,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,App TechMotors,3264edbd4c,1,2026-10,1,1,1
+131,5,1,1,2026-02-25,10,1062.4,0,0,1,22,padrao,2021,81159,239,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,f92b49573f,5,2026-02,1,0,0
+123,5,1,1,2026-10-26,10,642.0,0,0,1,22,clube_tech,2020,24941,769,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,94e38467a5,6,2026-10,1,1,0
+180,5,1,1,2026-08-14,5,938.63,0,0,0,54,clube_tech,2025,72500,596,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,644dce1ac0,1,2026-08,1,1,0
+111,5,1,1,2026-08-22,8,623.54,0,0,1,43,clube_tech,2020,24910,713,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,App TechMotors,15eba27200,6,2026-08,1,1,0
+91,3,1,1,2026-12-16,6,706.57,1,1,0,31,padrao,2019,31963,789,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,App TechMotors,d43cb10aa0,7,2026-12,1,0,1
+131,3,1,1,2026-11-12,4,1344.18,1,1,0,22,padrao,2021,81159,239,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,App TechMotors,f92b49573f,5,2026-11,1,0,1
+89,3,1,1,2026-02-11,23,1654.64,1,0,0,54,padrao,2015,137318,49,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,App TechMotors,7a18aad68a,11,2026-02,1,0,1
+228,3,1,1,2026-11-29,11,696.82,1,2,1,67,clube_tech,2025,47400,848,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,App TechMotors,7d87832177,1,2026-11,1,1,1
+154,3,1,1,2026-09-18,17,1230.09,0,0,1,50,padrao,2019,89327,476,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,App TechMotors,c3803f0fe6,7,2026-09,1,0,1
+224,3,1,1,2026-04-11,5,674.79,0,0,0,65,clube_tech,2025,22616,715,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,App TechMotors,f25b073db1,1,2026-04,1,1,1
+145,3,1,1,2026-09-09,11,603.27,1,1,1,57,clube_tech,2023,18359,885,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,App TechMotors,07b88269a1,3,2026-09,1,1,1
+119,1,1,1,2026-11-17,22,1837.28,0,2,1,27,padrao,2013,179471,198,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2ae1db056b,13,2026-11,1,0,1
+209,1,1,1,2026-01-13,9,805.51,1,0,0,37,clube_tech,2024,17319,474,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,8a5ae356db,2,2026-01,1,1,1
+6,1,1,1,2026-08-24,7,759.98,1,0,0,64,clube_tech,2024,52111,488,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,4dcc5bb427,2,2026-08,1,1,1
+20,1,1,1,2026-12-30,7,686.17,1,0,0,55,clube_tech,2026,19805,567,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,8b32436dc6,0,2026-12,1,1,1
+27,1,1,1,2026-03-06,2,690.0,1,1,0,31,clube_tech,2024,44580,549,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,a890a869f3,2,2026-03,1,1,1
+27,1,1,1,2026-04-22,4,598.95,1,1,0,31,clube_tech,2024,44580,549,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,a890a869f3,2,2026-04,1,1,1
+79,1,1,1,2026-09-26,1,869.22,1,1,0,40,clube_tech,2019,60212,527,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,f63068de60,7,2026-09,1,1,1
+195,1,1,1,2026-01-29,3,796.9,1,0,0,66,clube_tech,2019,47737,918,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,57290675f4,7,2026-01,1,1,1
+107,1,1,1,2026-05-01,6,1347.87,1,1,1,36,padrao,2021,83518,207,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,45b81ee86e,5,2026-05,1,0,1
+240,1,1,1,2026-03-24,9,786.82,1,0,0,24,clube_tech,2021,70331,478,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,e94c75aec4,5,2026-03,1,1,1
+99,1,1,1,2026-04-12,4,726.64,1,1,0,35,clube_tech,2020,58892,860,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2a0ba76f31,6,2026-04,1,1,1
+29,1,1,1,2026-09-22,11,1013.89,0,3,1,22,padrao,2021,54540,183,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,039102c2dd,5,2026-09,1,0,1
+93,1,1,1,2026-04-03,19,1334.94,1,0,0,64,padrao,2010,101254,170,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2a8a69159f,16,2026-04,1,0,1
+212,1,1,1,2026-03-06,16,927.69,1,0,0,38,padrao,2020,70945,265,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,086c5634ec,6,2026-03,1,0,1
+203,1,1,1,2026-12-24,7,734.37,1,0,0,64,clube_tech,2026,67337,474,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,92c125ffd3,0,2026-12,1,1,1
+137,1,1,1,2026-05-08,14,1212.19,1,0,0,44,padrao,2020,63574,332,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,77bfc3e3fe,6,2026-05,1,0,1
+120,1,1,1,2026-06-15,16,1036.13,0,0,1,23,padrao,2020,55954,205,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,a7482adffd,6,2026-06,1,0,1
+161,1,1,1,2026-04-09,2,700.67,1,0,0,65,clube_tech,2021,25490,631,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,d46cc085b9,5,2026-04,1,1,1
+172,1,1,1,2026-05-27,11,1094.47,1,0,0,53,padrao,2020,46249,916,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,70b032e1be,6,2026-05,1,0,1
+226,1,1,1,2026-06-13,11,757.52,1,0,0,24,clube_tech,2023,45933,825,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,49c987785c,3,2026-06,1,1,1
+104,1,1,1,2026-09-05,6,964.46,1,2,0,47,padrao,2019,60034,491,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,2d325c7df9,7,2026-09,1,0,1
+237,1,1,1,2026-08-24,9,854.27,1,0,0,63,clube_tech,2021,72081,787,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,App TechMotors,8a64c405b7,5,2026-08,1,1,1
+165,7,1,1,2026-05-24,4,490.96,0,0,1,43,clube_tech,2022,70945,638,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,App TechMotors,d17d97f62c,4,2026-05,1,1,0
+150,7,1,1,2026-03-07,10,742.59,0,0,0,47,clube_tech,2023,19783,895,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,App TechMotors,a23e126e17,3,2026-03,1,1,0
+137,7,1,1,2026-03-09,7,1155.22,0,0,0,44,padrao,2020,63574,332,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,App TechMotors,77bfc3e3fe,6,2026-03,1,0,0
+237,7,1,1,2026-09-07,11,805.51,0,0,0,63,clube_tech,2021,72081,787,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,App TechMotors,8a64c405b7,5,2026-09,1,1,0
+22,6,5,1,2026-02-07,5,477.55,0,0,0,26,clube_tech,2024,68156,696,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,c261a6e521,2,2026-02,1,1,0
+8,6,5,1,2026-05-19,19,1304.07,0,2,1,28,padrao,2016,165316,39,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,826bc1d9e2,10,2026-05,1,0,0
+224,6,5,1,2026-07-08,2,411.17,0,0,0,65,clube_tech,2025,22616,715,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,f25b073db1,1,2026-07,1,1,0
+132,2,5,1,2026-04-13,2,486.34,1,0,0,29,padrao,2021,53832,678,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,773f6e9daa,5,2026-04,1,0,1
+79,2,5,1,2026-07-27,2,365.9,1,1,0,40,clube_tech,2019,60212,527,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,f63068de60,7,2026-07,1,1,1
+190,2,5,1,2026-01-29,5,261.28,1,0,0,44,clube_tech,2019,28458,775,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,617eafb9d3,7,2026-01,1,1,1
+33,2,5,1,2026-10-05,4,296.13,1,0,0,64,padrao,2023,50155,772,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,528e0bf332,3,2026-10,1,0,1
+32,2,5,1,2026-07-31,7,321.74,1,0,0,56,clube_tech,2022,38144,866,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,567710650a,4,2026-07,1,1,1
+97,2,5,1,2026-05-19,8,422.62,1,0,0,42,clube_tech,2018,81668,201,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,4d86e863d3,8,2026-05,1,1,1
+58,2,5,1,2026-05-20,10,398.6,0,0,1,62,clube_tech,2025,64224,836,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,d7f14b4330,1,2026-05,1,1,1
+230,2,5,1,2026-09-08,6,599.91,1,0,0,64,padrao,2017,82573,474,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,bc9750b30d,9,2026-09,1,0,1
+125,8,5,1,2026-12-17,10,404.68,0,0,0,27,clube_tech,2020,71383,459,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,e02d035b61,6,2026-12,1,1,0
+103,8,5,1,2026-12-28,1,222.64,0,2,0,49,clube_tech,2025,14125,665,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,7901dd81a7,1,2026-12,1,1,0
+244,8,5,1,2026-08-10,10,225.17,0,0,1,39,clube_tech,2024,52996,765,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,528303241b,2,2026-08,1,1,0
+174,4,5,1,2026-03-25,2,464.68,1,1,0,29,padrao,2019,57368,696,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,26f700c1f0,7,2026-03,1,0,1
+159,4,5,1,2026-05-01,10,193.32,1,1,0,47,clube_tech,2021,19973,835,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,2228f0b3a9,5,2026-05,1,1,1
+225,4,5,1,2026-10-19,9,247.98,0,2,1,60,clube_tech,2022,24676,514,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,ae9ff7097f,4,2026-10,1,1,1
+206,4,5,1,2026-10-05,2,322.61,1,0,0,38,clube_tech,2020,48408,760,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,35a54ae969,6,2026-10,1,1,1
+17,4,5,1,2026-06-16,5,354.78,0,0,1,63,padrao,2024,38258,594,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,59a67042b1,2,2026-06,1,0,1
+18,4,5,1,2026-05-07,8,647.64,1,2,0,40,padrao,2017,70945,408,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,c951cefa00,9,2026-05,1,0,1
+24,4,5,1,2026-05-12,2,258.96,1,0,0,50,clube_tech,2024,70945,518,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,8e9c255456,2,2026-05,1,1,1
+103,4,5,1,2026-06-04,6,275.71,1,1,0,49,clube_tech,2025,14125,665,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,7901dd81a7,1,2026-06,1,1,1
+226,4,5,1,2026-07-06,8,304.37,1,0,0,24,clube_tech,2023,45933,825,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,49c987785c,3,2026-07,1,1,1
+111,4,5,1,2026-10-31,1,274.0,1,2,0,43,clube_tech,2020,24910,713,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,15eba27200,6,2026-10,1,1,1
+115,5,5,1,2026-12-17,16,388.14,0,1,1,27,clube_tech,2019,72139,497,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,00aa2c926a,7,2026-12,1,1,0
+47,5,5,1,2026-01-07,11,176.0,0,0,0,66,clube_tech,2023,33545,635,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,18fed1bc82,3,2026-01,1,1,0
+131,5,5,1,2026-01-18,14,603.03,0,0,0,22,padrao,2021,81159,239,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,f92b49573f,5,2026-01,1,0,0
+165,5,5,1,2026-06-03,7,198.8,1,1,0,43,clube_tech,2022,70945,638,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,d17d97f62c,4,2026-06,1,1,0
+15,3,5,1,2026-09-23,8,608.57,0,2,1,53,padrao,2022,44093,496,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,ec1a88d567,4,2026-09,1,0,1
+5,3,5,1,2026-03-01,4,279.29,1,0,0,23,clube_tech,2020,12784,553,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,9562aa73ee,6,2026-03,1,1,1
+10,3,5,1,2026-08-12,15,733.49,1,2,0,23,padrao,2021,55966,230,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,9d981ad734,5,2026-08,1,0,1
+170,3,5,1,2026-08-07,4,404.68,1,2,0,49,padrao,2014,71737,401,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,5722d6d02c,12,2026-08,1,0,1
+49,3,5,1,2026-09-22,9,524.44,1,0,0,64,padrao,2016,51801,418,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,96fcc05513,10,2026-09,1,0,1
+100,3,5,1,2026-03-23,8,404.68,1,0,0,43,clube_tech,2025,74519,799,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,41e8723dea,1,2026-03,1,1,1
+138,3,5,1,2026-05-28,9,651.8,1,0,0,23,padrao,2019,81455,283,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,c506901bc2,7,2026-05,1,0,1
+169,3,5,1,2026-09-25,4,241.64,1,1,0,39,clube_tech,2019,50258,624,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,ef508ebb03,7,2026-09,1,1,1
+124,3,5,1,2026-09-21,8,304.92,0,0,0,32,clube_tech,2025,51756,940,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,3264edbd4c,1,2026-09,1,1,1
+246,1,5,1,2026-05-14,18,427.16,0,0,1,66,clube_tech,2010,114129,86,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,87f336cee9,16,2026-05,1,1,1
+51,1,5,1,2026-01-16,20,1194.89,0,1,1,28,padrao,2015,134081,156,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,b8e02a70e3,11,2026-01,1,0,1
+5,1,5,1,2026-05-21,4,195.0,1,0,0,23,clube_tech,2020,12784,553,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,9562aa73ee,6,2026-05,1,1,1
+79,1,5,1,2026-06-29,4,389.99,1,0,0,40,clube_tech,2019,60212,527,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,f63068de60,7,2026-06,1,1,1
+205,1,5,1,2026-02-02,8,534.23,1,0,0,51,padrao,2019,68051,454,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,e5f6a08c22,7,2026-02,1,0,1
+37,1,5,1,2026-09-03,6,490.58,1,1,0,57,padrao,2020,50756,906,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,639578d5ba,6,2026-09,1,0,1
+185,1,5,1,2026-12-22,8,323.85,0,1,1,65,clube_tech,2021,66771,791,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,d6b92420f5,5,2026-12,1,1,1
+39,1,5,1,2026-02-17,12,460.24,0,0,0,60,clube_tech,2021,104031,330,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,a81cc8bc47,5,2026-02,1,1,1
+168,1,5,1,2026-03-24,1,193.91,1,0,0,66,clube_tech,2023,36861,593,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,70b95bf325,3,2026-03,1,1,1
+90,1,5,1,2026-10-18,3,735.76,0,0,0,38,padrao,2018,84811,317,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,6ee5029b07,8,2026-10,1,0,1
+221,1,5,1,2026-11-18,14,810.18,1,2,0,34,padrao,2018,93543,275,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,5768c464d3,8,2026-11,1,0,1
+171,1,5,1,2026-04-12,11,739.69,1,0,0,25,padrao,2014,97487,234,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,1321dd9327,12,2026-04,1,0,1
+219,1,5,1,2026-04-19,3,741.08,1,0,1,25,padrao,2018,60317,389,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,254800aad0,8,2026-04,1,0,1
+239,1,5,1,2026-11-28,4,447.84,0,0,0,46,clube_tech,2014,79701,277,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,2750be3f14,12,2026-11,1,1,1
+43,1,5,1,2026-11-05,5,364.22,1,0,0,57,clube_tech,2022,19400,852,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,d4c97b11f8,4,2026-11,1,1,1
+223,7,5,1,2026-12-22,10,261.35,0,1,0,50,clube_tech,2024,20436,685,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,164fbb9dd6,2,2026-12,1,1,0
+37,7,5,1,2026-06-07,11,532.65,0,1,0,57,padrao,2020,50756,906,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,639578d5ba,6,2026-06,1,0,0
+46,7,5,1,2026-04-20,15,993.46,0,0,1,42,padrao,2017,105566,323,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,App TechMotors,2c6b2ce5a6,9,2026-04,1,0,0
+12,6,3,1,2026-10-24,5,1600.73,0,0,0,63,padrao,2013,148006,73,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,App TechMotors,9c3d69563d,13,2026-10,0,0,0
+51,2,3,1,2026-10-30,5,1134.96,0,2,1,28,padrao,2015,134081,156,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,b8e02a70e3,11,2026-10,0,0,1
+194,2,3,1,2026-01-20,7,669.37,1,0,0,48,clube_tech,2021,91828,488,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,bc1e85e447,5,2026-01,0,1,1
+194,2,3,1,2026-03-16,5,822.87,0,0,0,48,clube_tech,2021,91828,488,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,bc1e85e447,5,2026-03,0,1,1
+166,2,3,1,2026-12-21,5,1134.96,1,1,0,28,padrao,2008,96759,160,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,8f29f0ab72,18,2026-12,0,0,1
+127,2,3,1,2026-11-09,10,1317.82,0,1,1,41,padrao,2008,96342,120,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,917808ba8e,18,2026-11,0,0,1
+187,2,3,1,2026-05-28,10,1344.91,0,0,0,44,padrao,2008,123529,134,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,8f3d9ba6b2,18,2026-05,0,0,1
+93,2,3,1,2026-11-22,15,1231.05,0,1,1,64,padrao,2010,101254,170,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,2a8a69159f,16,2026-11,0,0,1
+126,2,3,1,2026-10-10,2,1021.99,1,0,0,31,padrao,2017,84809,192,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,885947d690,9,2026-10,0,0,1
+114,2,3,1,2026-04-04,5,1574.98,0,0,0,58,padrao,2016,153656,200,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,c5c16185d9,10,2026-04,0,0,1
+243,2,3,1,2026-04-15,17,997.42,1,0,0,45,clube_tech,2013,175199,152,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,543d13c26c,13,2026-04,0,1,1
+186,2,3,1,2026-04-26,16,1131.2,1,1,0,38,padrao,2015,93285,299,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,523714858a,11,2026-04,0,0,1
+44,2,3,1,2026-12-21,21,903.42,1,3,0,28,clube_tech,2011,149098,130,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,0fd143f854,15,2026-12,0,1,1
+116,2,3,1,2026-09-04,17,1199.48,1,1,0,45,padrao,2014,108046,150,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,bd96bffa6d,12,2026-09,0,0,1
+87,2,3,1,2026-08-17,9,1336.26,0,2,1,60,padrao,2019,110215,431,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,e069a7364a,7,2026-08,0,0,1
+53,2,3,1,2026-08-21,18,1584.51,0,0,1,29,padrao,2008,178285,164,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,b9f1406174,18,2026-08,0,0,1
+95,2,3,1,2026-09-17,7,1463.45,0,0,0,25,padrao,2015,136240,214,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,5693cfeac8,11,2026-09,0,0,1
+124,2,3,1,2026-12-20,3,624.63,1,0,0,32,clube_tech,2025,51756,940,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,App TechMotors,3264edbd4c,1,2026-12,0,1,1
+248,8,3,1,2026-11-04,11,1351.86,0,0,0,62,padrao,2016,121292,189,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,App TechMotors,8ddd0406ff,10,2026-11,0,0,0
+12,8,3,1,2026-03-09,5,1431.31,0,0,0,63,padrao,2013,148006,73,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,App TechMotors,9c3d69563d,13,2026-03,0,0,0
+147,8,3,1,2026-12-05,16,1080.81,1,0,0,66,padrao,2015,61478,294,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,App TechMotors,fb25d7cac7,11,2026-12,0,0,0
+87,8,3,1,2026-11-01,10,1222.08,0,3,0,60,padrao,2019,110215,431,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,App TechMotors,e069a7364a,7,2026-11,0,0,0
+115,4,3,1,2026-01-02,9,665.16,0,0,0,27,clube_tech,2019,72139,497,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,00aa2c926a,7,2026-01,0,1,1
+51,4,3,1,2026-01-04,17,1377.26,0,0,1,28,padrao,2015,134081,156,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,b8e02a70e3,11,2026-01,0,0,1
+6,4,3,1,2026-09-06,2,673.88,1,0,0,64,clube_tech,2024,52111,488,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,4dcc5bb427,2,2026-09,0,1,1
+250,4,3,1,2026-02-09,19,1571.2,1,0,0,66,padrao,2016,144138,50,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,33bc0494d0,10,2026-02,0,0,1
+160,4,3,1,2026-02-20,14,1013.76,1,0,1,48,padrao,2015,81368,307,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,38c83f05e7,11,2026-02,0,0,1
+229,4,3,1,2026-04-22,5,1472.09,0,1,1,45,padrao,2011,138001,56,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,e1ca7bd44a,15,2026-04,0,0,1
+90,4,3,1,2026-02-21,4,1152.11,0,0,0,38,padrao,2018,84811,317,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,6ee5029b07,8,2026-02,0,0,1
+29,4,3,1,2026-06-13,3,839.9,0,2,1,22,padrao,2021,54540,183,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,039102c2dd,5,2026-06,0,0,1
+81,4,3,1,2026-11-02,5,1360.34,0,1,0,22,padrao,2008,140543,51,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,20ecd714da,18,2026-11,0,0,1
+117,4,3,1,2026-08-04,20,1657.9,0,0,1,61,padrao,2012,171323,171,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,020c30c6d8,14,2026-08,0,0,1
+117,4,3,1,2026-11-01,22,1895.18,0,1,1,61,padrao,2012,171323,171,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,020c30c6d8,14,2026-11,0,0,1
+138,4,3,1,2026-05-26,13,1122.55,0,0,0,23,padrao,2019,81455,283,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,c506901bc2,7,2026-05,0,0,1
+193,4,3,1,2026-06-06,18,1397.99,0,0,1,43,padrao,2012,146226,76,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,ca1778e891,14,2026-06,0,0,1
+151,4,3,1,2026-06-14,3,1134.96,0,0,1,54,padrao,2015,122306,119,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,dcb3217ff9,11,2026-06,0,0,1
+173,4,3,1,2026-07-10,2,898.14,1,0,0,54,padrao,2020,71399,357,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,App TechMotors,1c497bb471,6,2026-07,0,0,1
+220,5,3,1,2026-12-02,22,1647.46,0,2,1,66,padrao,2009,169038,189,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,App TechMotors,677ddc64c5,17,2026-12,0,0,0
+2,5,3,1,2026-10-20,13,1257.32,0,1,0,39,padrao,2016,127745,73,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,App TechMotors,680d8f1b15,10,2026-10,0,0,0
+208,5,3,1,2026-08-30,5,975.54,0,2,0,52,padrao,2018,56344,394,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,App TechMotors,2787305f79,8,2026-08,0,0,0
+70,5,3,1,2026-09-13,21,1359.2,0,1,0,49,padrao,2010,140445,101,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,App TechMotors,475ba6da16,16,2026-09,0,0,0
+15,3,3,1,2026-08-03,6,1015.98,1,2,0,53,padrao,2022,44093,496,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,ec1a88d567,4,2026-08,0,0,1
+188,3,3,1,2026-04-13,12,1266.89,1,1,0,30,padrao,2021,105774,380,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,1d698dd21d,5,2026-04,0,0,1
+148,3,3,1,2026-07-11,8,849.85,0,1,1,57,padrao,2015,59153,217,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,b47ea48c60,11,2026-07,0,0,1
+4,3,3,1,2026-09-22,8,897.09,0,3,1,43,padrao,2020,80777,306,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,013de38b7a,6,2026-09,0,0,1
+29,3,3,1,2026-11-22,15,909.21,1,4,0,22,padrao,2021,54540,183,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,039102c2dd,5,2026-11,0,0,1
+170,3,3,1,2026-04-11,11,1038.05,0,1,1,49,padrao,2014,71737,401,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,5722d6d02c,12,2026-04,0,0,1
+193,3,3,1,2026-06-11,13,1404.6,0,1,1,43,padrao,2012,146226,76,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,ca1778e891,14,2026-06,0,0,1
+158,3,3,1,2026-06-04,14,1343.07,0,0,1,47,padrao,2016,135738,82,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,11356976a5,10,2026-06,0,0,1
+237,3,3,1,2026-06-12,8,588.22,1,0,0,63,clube_tech,2021,72081,787,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,App TechMotors,8a64c405b7,5,2026-06,0,1,1
+199,1,3,1,2026-01-06,7,1405.3,0,0,1,55,padrao,2014,118150,171,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,App TechMotors,d5bc5c6899,12,2026-01,0,0,1
+91,1,3,1,2026-01-08,4,671.98,0,0,1,31,padrao,2019,31963,789,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,App TechMotors,d43cb10aa0,7,2026-01,0,0,1
+179,1,3,1,2026-10-08,10,1306.81,0,0,0,42,padrao,2014,112327,26,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,App TechMotors,66cb39601c,12,2026-10,0,0,1
+189,1,3,1,2026-08-03,8,841.27,1,1,0,64,clube_tech,2019,100961,208,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,App TechMotors,010f73aaba,7,2026-08,0,1,1
+126,1,3,1,2026-04-13,4,1069.95,1,0,0,31,padrao,2017,84809,192,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,App TechMotors,885947d690,9,2026-04,0,0,1
+114,1,3,1,2026-11-03,18,1475.27,0,0,1,58,padrao,2016,153656,200,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,App TechMotors,c5c16185d9,10,2026-11,0,0,1
+36,1,3,1,2026-08-20,9,1263.07,1,0,0,66,padrao,2015,128496,40,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,App TechMotors,2ffc041799,11,2026-08,0,0,1
+199,7,3,1,2026-08-14,9,1372.05,0,3,0,55,padrao,2014,118150,171,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,App TechMotors,d5bc5c6899,12,2026-08,0,0,0
+241,7,3,1,2026-08-09,17,1291.79,0,0,1,46,padrao,2009,120931,189,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,App TechMotors,34ce62518a,17,2026-08,0,0,0
+194,7,3,1,2026-05-24,16,670.16,0,0,0,48,clube_tech,2021,91828,488,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,App TechMotors,bc1e85e447,5,2026-05,0,1,0
+148,7,3,1,2026-03-04,3,842.59,0,0,0,57,padrao,2015,59153,217,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,App TechMotors,b47ea48c60,11,2026-03,0,0,0
+213,7,3,1,2026-04-28,7,892.91,0,0,0,35,padrao,2020,53820,186,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,App TechMotors,9f92b26db4,6,2026-04,0,0,0
+48,7,3,1,2026-10-12,15,464.76,0,0,0,52,clube_tech,2015,54348,342,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,App TechMotors,beb7f88e3e,11,2026-10,0,1,0
+36,7,3,1,2026-10-12,11,1421.94,0,0,1,66,padrao,2015,128496,40,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,App TechMotors,2ffc041799,11,2026-10,0,0,0
+236,6,2,1,2026-04-11,14,407.71,0,0,0,44,clube_tech,2014,91600,278,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,01aba78b35,12,2026-04,1,1,0
+88,6,2,1,2026-04-29,2,589.08,0,0,0,55,padrao,2015,51941,487,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,545558fb45,11,2026-04,1,0,0
+131,2,2,1,2026-01-24,9,872.43,1,0,0,22,padrao,2021,81159,239,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,f92b49573f,5,2026-01,1,0,1
+33,2,2,1,2026-04-11,10,717.92,1,0,0,64,padrao,2023,50155,772,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,528e0bf332,3,2026-04,1,0,1
+37,2,2,1,2026-12-06,9,581.93,1,1,0,57,padrao,2020,50756,906,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,639578d5ba,6,2026-12,1,0,1
+142,2,2,1,2026-02-15,6,425.04,1,0,0,54,padrao,2023,44154,888,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,f9679947c0,3,2026-02,1,0,1
+31,2,2,1,2026-08-14,16,1038.94,0,0,1,53,padrao,2016,111387,331,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,7aed4f7c9c,10,2026-08,1,0,1
+46,2,2,1,2026-03-04,12,924.84,1,0,0,42,padrao,2017,105566,323,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,2c6b2ce5a6,9,2026-03,1,0,1
+129,2,2,1,2026-03-12,5,279.04,1,0,0,26,clube_tech,2024,24219,685,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,066bc749b7,2,2026-03,1,1,1
+84,2,2,1,2026-09-30,8,740.31,1,1,0,65,padrao,2023,72381,671,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,d992be54e0,3,2026-09,1,0,1
+144,2,2,1,2026-10-22,10,370.1,0,1,1,31,clube_tech,2019,58197,743,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,1c6428c4c7,7,2026-10,1,1,1
+226,2,2,1,2026-09-27,9,419.64,1,0,0,24,clube_tech,2023,45933,825,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,49c987785c,3,2026-09,1,1,1
+65,2,2,1,2026-05-13,8,500.22,0,0,1,31,padrao,2026,23023,905,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,8dd3d737a0,0,2026-05,1,0,1
+216,2,2,1,2026-08-13,9,410.32,1,0,0,52,clube_tech,2026,68290,557,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,23736b7bd6,0,2026-08,1,1,1
+238,8,2,1,2026-07-30,11,411.32,0,0,0,45,clube_tech,2021,40831,676,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,c49c6ec52b,5,2026-07,1,1,0
+42,8,2,1,2026-08-07,2,514.81,0,0,0,41,padrao,2021,45728,366,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,eecfefad3a,5,2026-08,1,0,0
+47,4,2,1,2026-03-17,8,403.82,0,0,1,66,clube_tech,2023,33545,635,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,18fed1bc82,3,2026-03,1,1,1
+222,4,2,1,2026-11-30,9,532.92,0,2,0,60,padrao,2019,61371,208,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,243cd25ac5,7,2026-11,1,0,1
+206,4,2,1,2026-04-03,10,218.64,1,0,0,38,clube_tech,2020,48408,760,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,35a54ae969,6,2026-04,1,1,1
+23,4,2,1,2026-01-26,2,180.81,1,0,0,47,clube_tech,2026,15506,934,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,8419584b8a,0,2026-01,1,1,1
+57,4,2,1,2026-04-10,7,351.39,1,1,0,49,clube_tech,2024,70425,597,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,fab36c607d,2,2026-04,1,1,1
+73,4,2,1,2026-09-15,3,328.57,1,0,0,39,clube_tech,2026,58318,626,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,68affbd879,0,2026-09,1,1,1
+156,4,2,1,2026-10-22,2,815.03,1,0,0,67,padrao,2022,70549,920,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,05db01516d,4,2026-10,1,0,1
+61,4,2,1,2026-02-16,9,345.76,1,0,0,37,clube_tech,2024,39860,652,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,a0b2987355,2,2026-02,1,1,1
+99,4,2,1,2026-07-16,4,338.93,1,1,0,35,clube_tech,2020,58892,860,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,2a0ba76f31,6,2026-07,1,1,1
+24,4,2,1,2026-03-03,7,179.4,1,0,0,50,clube_tech,2024,70945,518,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,8e9c255456,2,2026-03,1,1,1
+120,4,2,1,2026-11-06,16,846.03,1,1,1,23,padrao,2020,55954,205,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,a7482adffd,6,2026-11,1,0,1
+84,4,2,1,2026-11-24,1,714.53,1,1,0,65,padrao,2023,72381,671,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,d992be54e0,3,2026-11,1,0,1
+116,4,2,1,2026-07-21,4,1054.61,0,1,0,45,padrao,2014,108046,150,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,bd96bffa6d,12,2026-07,1,0,1
+138,4,2,1,2026-05-01,14,759.26,1,0,0,23,padrao,2019,81455,283,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,c506901bc2,7,2026-05,1,0,1
+83,4,2,1,2026-07-16,10,335.79,1,1,0,24,clube_tech,2021,44049,717,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,1b14ad6348,5,2026-07,1,1,1
+145,4,2,1,2026-12-08,10,257.56,0,2,0,57,clube_tech,2023,18359,885,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,07b88269a1,3,2026-12,1,1,1
+134,4,2,1,2026-12-20,2,946.52,0,2,1,35,padrao,2020,71965,581,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,f9585bb908,6,2026-12,1,0,1
+55,4,2,1,2026-09-16,7,461.71,1,1,0,65,padrao,2019,71790,270,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,95da882b65,7,2026-09,1,0,1
+168,5,2,1,2026-08-19,9,288.15,0,0,0,66,clube_tech,2023,36861,593,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,70b95bf325,3,2026-08,1,1,0
+233,5,2,1,2026-06-06,4,925.4,0,0,0,50,padrao,2020,83197,422,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,d25c4da8e7,6,2026-06,1,0,0
+219,5,2,1,2026-04-20,4,648.31,0,1,0,25,padrao,2018,60317,389,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,254800aad0,8,2026-04,1,0,0
+202,3,2,1,2026-10-11,3,328.09,1,1,0,30,clube_tech,2019,47111,466,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,4a33ac1061,7,2026-10,1,1,1
+66,3,2,1,2026-08-30,3,945.8,1,0,0,45,padrao,2017,74703,301,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,3cca896f2f,9,2026-08,1,0,1
+222,3,2,1,2026-07-01,4,650.93,1,2,0,60,padrao,2019,61371,208,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,243cd25ac5,7,2026-07,1,0,1
+57,3,2,1,2026-05-27,8,639.31,1,1,0,49,clube_tech,2024,70425,597,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,fab36c607d,2,2026-05,1,1,1
+37,3,2,1,2026-12-04,7,603.43,1,1,0,57,padrao,2020,50756,906,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,639578d5ba,6,2026-12,1,0,1
+176,3,2,1,2026-03-21,5,326.24,1,0,0,58,clube_tech,2021,51986,546,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,1cf6c918a2,5,2026-03,1,1,1
+72,1,2,1,2026-01-03,4,410.41,0,0,1,66,padrao,2023,13015,738,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,cfea95be9e,3,2026-01,1,0,1
+62,1,2,1,2026-10-13,3,560.52,1,0,0,57,padrao,2021,42354,469,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,381296fa73,5,2026-10,1,0,1
+113,1,2,1,2026-06-18,18,1464.29,1,1,0,47,padrao,2009,170703,78,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,664bd436a6,17,2026-06,1,0,1
+202,1,2,1,2026-09-10,11,367.52,1,0,1,30,clube_tech,2019,47111,466,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,4a33ac1061,7,2026-09,1,1,1
+15,1,2,1,2026-07-15,1,804.01,0,1,1,53,padrao,2022,44093,496,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,ec1a88d567,4,2026-07,1,0,1
+88,1,2,1,2026-07-01,9,607.57,1,0,0,55,padrao,2015,51941,487,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,545558fb45,11,2026-07,1,0,1
+61,1,2,1,2026-12-10,9,289.24,0,0,0,37,clube_tech,2024,39860,652,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,a0b2987355,2,2026-12,1,1,1
+39,1,2,1,2026-12-11,15,592.71,1,1,0,60,clube_tech,2021,104031,330,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,a81cc8bc47,5,2026-12,1,1,1
+210,1,2,1,2026-04-04,4,646.83,0,0,0,33,padrao,2025,72986,859,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,1e4a06d425,1,2026-04,1,0,1
+210,1,2,1,2026-09-09,10,725.93,0,0,1,33,padrao,2025,72986,859,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,1e4a06d425,1,2026-09,1,0,1
+103,1,2,1,2026-04-18,1,249.18,1,1,0,49,clube_tech,2025,14125,665,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,7901dd81a7,1,2026-04,1,1,1
+110,1,2,1,2026-07-31,3,468.55,1,1,0,24,clube_tech,2019,71500,595,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,e21db13953,7,2026-07,1,1,1
+176,1,2,1,2026-03-12,10,540.85,1,0,0,58,clube_tech,2021,51986,546,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,1cf6c918a2,5,2026-03,1,1,1
+176,1,2,1,2026-12-27,1,355.41,1,0,0,58,clube_tech,2021,51986,546,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,1cf6c918a2,5,2026-12,1,1,1
+86,1,2,1,2026-03-17,6,271.57,1,0,0,58,clube_tech,2023,24173,515,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,2c095311a2,3,2026-03,1,1,1
+100,1,2,1,2026-05-05,8,484.52,1,0,0,43,clube_tech,2025,74519,799,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,41e8723dea,1,2026-05,1,1,1
+181,1,2,1,2026-05-20,3,363.22,1,0,0,40,clube_tech,2022,62460,637,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,c2932a4ac9,4,2026-05,1,1,1
+172,1,2,1,2026-10-11,8,696.36,1,1,1,53,padrao,2020,46249,916,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,70b032e1be,6,2026-10,1,0,1
+78,1,2,1,2026-12-05,6,460.74,1,0,0,44,padrao,2023,15636,614,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,6f31937da6,3,2026-12,1,0,1
+216,1,2,1,2026-12-25,1,465.35,1,0,0,52,clube_tech,2026,68290,557,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,App TechMotors,23736b7bd6,0,2026-12,1,1,1
+250,7,2,1,2026-01-23,16,1179.61,0,0,0,66,padrao,2016,144138,50,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,33bc0494d0,10,2026-01,1,0,0
+215,7,2,1,2026-02-19,13,851.23,0,0,0,52,padrao,2019,96571,282,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,053b9f6513,7,2026-02,1,0,0
+226,7,2,1,2026-08-24,5,334.2,0,0,0,24,clube_tech,2023,45933,825,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,49c987785c,3,2026-08,1,1,0
+167,7,2,1,2026-11-17,1,312.52,0,0,0,40,clube_tech,2024,14079,607,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,App TechMotors,99a845e420,2,2026-11,1,1,0
+96,6,4,3,2026-05-15,11,1346.47,1,0,0,48,padrao,2018,73732,301,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,ec4c4904d4,8,2026-05,0,0,0
+20,6,4,3,2026-01-16,8,882.71,0,0,0,55,clube_tech,2026,19805,567,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,8b32436dc6,0,2026-01,0,1,0
+157,6,4,3,2026-02-23,15,1717.37,0,0,0,61,padrao,2020,113244,488,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,434abf5618,6,2026-02,0,0,0
+40,2,4,3,2026-01-25,17,1377.07,1,0,1,58,padrao,2017,81208,362,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,6aec6b80b2,9,2026-01,0,0,1
+236,2,4,3,2026-04-12,13,1073.41,1,0,1,44,clube_tech,2014,91600,278,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,01aba78b35,12,2026-04,0,1,1
+106,2,4,3,2026-10-22,2,892.36,0,1,0,66,clube_tech,2020,52441,743,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,c9c1328f7b,6,2026-10,0,1,1
+2,2,4,3,2026-06-24,10,1810.54,0,1,0,39,padrao,2016,127745,73,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,680d8f1b15,10,2026-06,0,0,1
+204,2,4,3,2026-11-22,5,1759.04,0,3,1,24,padrao,2009,129020,127,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,b2db317f42,17,2026-11,0,0,1
+164,8,4,3,2026-08-02,4,1050.81,0,0,0,28,clube_tech,2014,91163,356,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,5ed59b601b,12,2026-08,0,1,0
+198,8,4,3,2026-01-25,5,1830.12,0,1,0,32,padrao,2011,119762,58,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,875b7c6208,15,2026-01,0,0,0
+63,8,4,3,2026-03-21,18,1319.24,0,0,0,62,clube_tech,2008,133413,162,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,7ae7bc919b,18,2026-03,0,1,0
+105,4,4,3,2026-06-17,4,2098.93,0,0,0,24,padrao,2014,179717,126,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,e7f698be3f,12,2026-06,0,0,1
+229,4,4,3,2026-08-06,19,1976.44,0,2,1,45,padrao,2011,138001,56,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,e1ca7bd44a,15,2026-08,0,0,1
+12,4,4,3,2026-11-08,11,1788.26,0,0,1,63,padrao,2013,148006,73,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,9c3d69563d,13,2026-11,0,0,1
+96,5,4,3,2026-07-04,16,1419.25,0,0,1,48,padrao,2018,73732,301,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,ec4c4904d4,8,2026-07,0,0,0
+154,3,4,3,2026-04-20,13,1415.57,0,0,0,50,padrao,2019,89327,476,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,c3803f0fe6,7,2026-04,0,0,1
+186,3,4,3,2026-04-22,6,1559.1,0,0,1,38,padrao,2015,93285,299,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,523714858a,11,2026-04,0,0,1
+44,3,4,3,2026-08-03,15,1272.96,0,1,1,28,clube_tech,2011,149098,130,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,0fd143f854,15,2026-08,0,1,1
+95,3,4,3,2026-08-01,24,1827.3,1,0,0,25,padrao,2015,136240,214,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,5693cfeac8,11,2026-08,0,0,1
+179,1,4,3,2026-03-25,4,1592.64,1,0,0,42,padrao,2014,112327,26,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,66cb39601c,12,2026-03,0,0,1
+70,1,4,3,2026-03-14,18,1763.02,1,0,0,49,padrao,2010,140445,101,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,475ba6da16,16,2026-03,0,0,1
+143,1,4,3,2026-05-22,7,1077.33,0,0,1,25,clube_tech,2019,104201,189,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,d37bf620b9,7,2026-05,0,1,1
+145,1,4,3,2026-08-15,1,723.36,1,1,0,57,clube_tech,2023,18359,885,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,WhatsApp Bot,07b88269a1,3,2026-08,0,1,1
+179,7,4,3,2026-08-07,17,1721.1,0,0,0,42,padrao,2014,112327,26,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,66cb39601c,12,2026-08,0,0,0
+205,7,4,3,2026-11-20,2,1385.58,0,0,1,51,padrao,2019,68051,454,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,e5f6a08c22,7,2026-11,0,0,0
+154,7,4,3,2026-11-07,3,1620.1,1,1,0,50,padrao,2019,89327,476,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,c3803f0fe6,7,2026-11,0,0,0
+12,7,4,3,2026-12-08,18,1928.63,0,1,0,63,padrao,2013,148006,73,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,9c3d69563d,13,2026-12,0,0,0
+82,7,4,3,2026-06-20,12,887.18,0,0,0,52,clube_tech,2021,59489,429,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,6e3f873eca,5,2026-06,0,1,0
+95,7,4,3,2026-12-05,15,1814.66,0,0,0,25,padrao,2015,136240,214,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,WhatsApp Bot,5693cfeac8,11,2026-12,0,0,0
+82,6,6,3,2026-06-23,16,455.54,0,0,0,52,clube_tech,2021,59489,429,Centro Automotivo Gama,Gama,4,basico,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,6e3f873eca,5,2026-06,0,1,0
+193,6,6,3,2026-12-10,17,1272.74,0,2,0,43,padrao,2012,146226,76,Centro Automotivo Gama,Gama,4,basico,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,ca1778e891,14,2026-12,0,0,0
+242,2,6,3,2026-08-29,14,1475.82,0,1,1,61,padrao,2016,159772,158,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,88e0c74861,10,2026-08,0,0,1
+146,2,6,3,2026-03-29,10,604.12,1,0,0,50,clube_tech,2026,72572,496,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,e3c99ae5e8,0,2026-03,0,1,1
+197,8,6,3,2026-01-22,14,1139.43,0,0,0,57,padrao,2016,98276,328,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,1063bf342c,10,2026-01,0,0,0
+130,8,6,3,2026-12-23,8,1041.77,0,0,0,32,padrao,2014,110441,255,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,f6d944fbd0,12,2026-12,0,0,0
+246,4,6,3,2026-12-19,7,808.53,1,2,0,66,clube_tech,2010,114129,86,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,87f336cee9,16,2026-12,0,1,1
+63,5,6,3,2026-06-15,3,825.22,0,0,0,62,clube_tech,2008,133413,162,Box Guará Express,Guará,4,basico,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,7ae7bc919b,18,2026-06,0,1,0
+188,3,6,3,2026-03-07,9,1109.05,0,0,1,30,padrao,2021,105774,380,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,1d698dd21d,5,2026-03,0,0,1
+160,3,6,3,2026-03-26,7,913.16,1,1,0,48,padrao,2015,81368,307,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,38c83f05e7,11,2026-03,0,0,1
+204,3,6,3,2026-02-26,7,1264.65,0,0,1,24,padrao,2009,129020,127,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,b2db317f42,17,2026-02,0,0,1
+141,3,6,3,2026-09-22,11,1197.92,0,0,0,51,padrao,2014,95922,183,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,ebc7321452,12,2026-09,0,0,1
+106,1,6,3,2026-06-26,7,988.075,0,1,0,66,clube_tech,2020,52441,743,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,c9c1328f7b,6,2026-06,0,1,1
+13,1,6,3,2026-10-17,18,1628.74,0,2,1,58,padrao,2019,175135,72,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,aac1e77868,7,2026-10,0,0,1
+12,7,6,3,2026-04-19,18,1386.11,0,0,0,63,padrao,2013,148006,73,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,WhatsApp Bot,9c3d69563d,13,2026-04,0,0,0
+66,6,1,3,2026-01-14,14,1180.72,0,0,0,45,padrao,2017,74703,301,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,3cca896f2f,9,2026-01,1,0,0
+188,2,1,3,2026-06-27,8,1292.3,0,1,1,30,padrao,2021,105774,380,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,1d698dd21d,5,2026-06,1,0,1
+60,2,1,3,2026-07-04,9,646.08,1,0,0,65,clube_tech,2023,34700,766,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,f92a664f8a,3,2026-07,1,1,1
+88,2,1,3,2026-09-18,11,909.04,1,0,0,55,padrao,2015,51941,487,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,545558fb45,11,2026-09,1,0,1
+229,2,1,3,2026-10-28,21,1522.94,0,3,1,45,padrao,2011,138001,56,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,e1ca7bd44a,15,2026-10,1,0,1
+129,2,1,3,2026-12-15,1,699.77,1,0,0,26,clube_tech,2024,24219,685,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,066bc749b7,2,2026-12,1,1,1
+86,2,1,3,2026-12-11,8,752.88,1,0,0,58,clube_tech,2023,24173,515,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,2c095311a2,3,2026-12,1,1,1
+181,2,1,3,2026-03-26,4,805.51,1,0,0,40,clube_tech,2022,62460,637,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,c2932a4ac9,4,2026-03,1,1,1
+152,2,1,3,2026-04-20,9,1135.38,1,0,0,26,padrao,2026,65028,777,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,38519ef38f,0,2026-04,1,0,1
+226,2,1,3,2026-05-08,4,715.63,1,0,0,24,clube_tech,2023,45933,825,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,49c987785c,3,2026-05,1,1,1
+97,2,1,3,2026-06-06,8,770.85,1,0,0,42,clube_tech,2018,81668,201,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,4d86e863d3,8,2026-06,1,1,1
+62,8,1,3,2026-01-05,9,1078.83,0,0,0,57,padrao,2021,42354,469,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,381296fa73,5,2026-01,1,0,0
+195,8,1,3,2026-08-30,5,789.51,0,0,0,66,clube_tech,2019,47737,918,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,57290675f4,7,2026-08,1,1,0
+133,8,1,3,2026-11-06,7,563.97,0,1,0,51,clube_tech,2021,33204,614,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,1634502348,5,2026-11,1,1,0
+158,8,1,3,2026-08-03,13,1657.8,0,1,0,47,padrao,2016,135738,82,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,11356976a5,10,2026-08,1,0,0
+236,4,1,3,2026-02-01,13,831.88,1,0,0,44,clube_tech,2014,91600,278,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,01aba78b35,12,2026-02,1,1,1
+33,4,1,3,2026-10-04,8,1001.38,1,0,0,64,padrao,2023,50155,772,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,528e0bf332,3,2026-10,1,0,1
+14,4,1,3,2026-02-10,8,739.48,0,0,1,65,clube_tech,2023,33606,645,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,60936fd833,3,2026-02,1,1,1
+14,4,1,3,2026-05-17,5,738.27,0,1,1,65,clube_tech,2023,33606,645,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,60936fd833,3,2026-05,1,1,1
+177,4,1,3,2026-09-14,4,1225.33,0,0,1,29,padrao,2015,79911,267,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,5918e54710,11,2026-09,1,0,1
+144,4,1,3,2026-05-07,10,617.38,1,0,1,31,clube_tech,2019,58197,743,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,1c6428c4c7,7,2026-05,1,1,1
+154,5,1,3,2026-03-08,10,1477.48,0,0,0,50,padrao,2019,89327,476,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,c3803f0fe6,7,2026-03,1,0,0
+30,5,1,3,2026-04-25,5,810.18,0,0,0,37,clube_tech,2025,42977,946,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,c4702a5447,1,2026-04,1,1,0
+147,5,1,3,2026-11-22,2,1025.57,0,0,0,66,padrao,2015,61478,294,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,fb25d7cac7,11,2026-11,1,0,0
+163,3,1,3,2026-02-08,15,1286.78,1,0,0,64,padrao,2019,64097,335,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,03785e5b83,7,2026-02,1,0,1
+60,3,1,3,2026-01-28,11,609.11,1,0,0,65,clube_tech,2023,34700,766,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,f92a664f8a,3,2026-01,1,1,1
+107,3,1,3,2026-03-07,6,1260.5,0,0,1,36,padrao,2021,83518,207,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,45b81ee86e,5,2026-03,1,0,1
+94,3,1,3,2026-02-05,3,667.82,1,0,0,52,clube_tech,2016,56637,187,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,ef8e1d8e41,10,2026-02,1,1,1
+106,3,1,3,2026-07-14,5,668.86,1,1,0,66,clube_tech,2020,52441,743,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,c9c1328f7b,6,2026-07,1,1,1
+41,3,1,3,2026-11-04,8,744.86,1,1,0,46,clube_tech,2021,33352,735,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,ea25541d9e,5,2026-11,1,1,1
+46,3,1,3,2026-05-09,4,1458.38,1,1,0,42,padrao,2017,105566,323,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,2c6b2ce5a6,9,2026-05,1,0,1
+146,3,1,3,2026-12-28,5,904.93,0,0,1,50,clube_tech,2026,72572,496,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,e3c99ae5e8,0,2026-12,1,1,1
+84,3,1,3,2026-10-12,8,1239.05,1,1,0,65,padrao,2023,72381,671,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,d992be54e0,3,2026-10,1,0,1
+134,3,1,3,2026-11-28,6,1171.83,1,1,0,35,padrao,2020,71965,581,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,f9585bb908,6,2026-11,1,0,1
+246,1,1,3,2026-01-09,19,973.52,1,0,0,66,clube_tech,2010,114129,86,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,87f336cee9,16,2026-01,1,1,1
+27,1,1,3,2026-03-12,3,733.33,1,1,0,31,clube_tech,2024,44580,549,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,a890a869f3,2,2026-03,1,1,1
+225,1,1,3,2026-05-23,9,650.79,1,2,0,60,clube_tech,2022,24676,514,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,ae9ff7097f,4,2026-05,1,1,1
+214,1,1,3,2026-11-18,5,806.69,0,1,1,29,clube_tech,2020,53786,664,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,a962bd3abe,6,2026-11,1,1,1
+235,1,1,3,2026-12-28,7,812.1,1,1,0,24,clube_tech,2026,64997,454,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,12d6ee3aab,0,2026-12,1,1,1
+143,1,1,3,2026-11-18,6,910.46,0,3,0,25,clube_tech,2019,104201,189,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,d37bf620b9,7,2026-11,1,1,1
+48,1,1,3,2026-06-13,13,800.55,1,0,0,52,clube_tech,2015,54348,342,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,WhatsApp Bot,beb7f88e3e,11,2026-06,1,1,1
+45,7,1,3,2026-03-15,4,627.42,0,0,1,26,clube_tech,2021,49259,474,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,e3208b078c,5,2026-03,1,1,0
+110,7,1,3,2026-05-25,6,952.6,0,0,1,24,clube_tech,2019,71500,595,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,e21db13953,7,2026-05,1,1,0
+143,7,1,3,2026-06-15,10,873.68,0,1,1,25,clube_tech,2019,104201,189,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,d37bf620b9,7,2026-06,1,1,0
+145,7,1,3,2026-09-08,5,588.54,0,1,0,57,clube_tech,2023,18359,885,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,WhatsApp Bot,07b88269a1,3,2026-09,1,1,0
+72,6,5,3,2026-02-15,8,312.25,0,1,0,66,padrao,2023,13015,738,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,cfea95be9e,3,2026-02,1,0,0
+29,6,5,3,2026-02-24,14,609.48,1,0,1,22,padrao,2021,54540,183,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,039102c2dd,5,2026-02,1,0,0
+165,6,5,3,2026-03-01,5,348.66,0,0,0,43,clube_tech,2022,70945,638,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,d17d97f62c,4,2026-03,1,1,0
+211,2,5,3,2026-01-02,12,250.02,1,0,0,47,clube_tech,2020,72935,445,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,bb933110da,6,2026-01,1,1,1
+115,2,5,3,2026-11-22,3,351.27,0,0,1,27,clube_tech,2019,72139,497,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,00aa2c926a,7,2026-11,1,1,1
+214,2,5,3,2026-04-13,2,280.26,1,1,0,29,clube_tech,2020,53786,664,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,a962bd3abe,6,2026-04,1,1,1
+80,2,5,3,2026-07-12,1,285.5,1,0,0,22,clube_tech,2021,65932,654,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,2d12f5d8aa,5,2026-07,1,1,1
+14,2,5,3,2026-09-10,5,283.42,1,2,1,65,clube_tech,2023,33606,645,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,60936fd833,3,2026-09,1,1,1
+1,2,5,3,2026-12-24,11,207.25,0,1,1,42,clube_tech,2026,18102,610,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,8581dcbd5d,0,2026-12,1,1,1
+59,2,5,3,2026-12-28,10,174.11,1,1,0,46,clube_tech,2019,29312,871,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,5ee71b5651,7,2026-12,1,1,1
+100,2,5,3,2026-05-18,8,420.68,1,0,0,43,clube_tech,2025,74519,799,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,41e8723dea,1,2026-05,1,1,1
+84,2,5,3,2026-04-30,9,662.69,1,0,0,65,padrao,2023,72381,671,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,d992be54e0,3,2026-04,1,0,1
+98,8,5,3,2026-02-19,12,275.93,0,0,0,22,clube_tech,2018,70945,225,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,56408b47a2,8,2026-02,1,1,0
+66,8,5,3,2026-04-19,16,662.4,0,0,0,45,padrao,2017,74703,301,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,3cca896f2f,9,2026-04,1,0,0
+214,4,5,3,2026-01-31,10,338.45,0,0,1,29,clube_tech,2020,53786,664,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,a962bd3abe,6,2026-01,1,1,1
+153,4,5,3,2026-02-09,4,447.05,1,0,0,49,clube_tech,2025,56409,842,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,26d214007d,1,2026-02,1,1,1
+41,5,5,3,2026-08-31,10,331.04,0,0,1,46,clube_tech,2021,33352,735,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,ea25541d9e,5,2026-08,1,1,0
+223,3,5,3,2026-01-18,7,150.39,0,0,1,50,clube_tech,2024,20436,685,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,164fbb9dd6,2,2026-01,1,1,1
+14,3,5,3,2026-04-15,10,391.43,1,1,0,65,clube_tech,2023,33606,645,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,60936fd833,3,2026-04,1,1,1
+157,3,5,3,2026-11-02,10,931.65,0,0,0,61,padrao,2020,113244,488,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,434abf5618,6,2026-11,1,0,1
+130,3,5,3,2026-10-22,9,1037.55,1,0,0,32,padrao,2014,110441,255,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,f6d944fbd0,12,2026-10,1,0,1
+10,1,5,3,2026-02-01,7,394.64,0,0,1,23,padrao,2021,55966,230,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,9d981ad734,5,2026-02,1,0,1
+8,1,5,3,2026-12-16,13,1298.7,0,4,1,28,padrao,2016,165316,39,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,826bc1d9e2,10,2026-12,1,0,1
+172,1,5,3,2026-07-10,8,661.24,0,0,1,53,padrao,2020,46249,916,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,70b032e1be,6,2026-07,1,0,1
+109,1,5,3,2026-07-11,10,346.68,0,0,0,38,clube_tech,2023,56243,474,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,3ede127192,3,2026-07,1,1,1
+50,1,5,3,2026-11-05,4,243.16,1,1,1,31,clube_tech,2020,47307,850,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,54896669ae,6,2026-11,1,1,1
+126,7,5,3,2026-12-24,6,735.07,1,0,1,31,padrao,2017,84809,192,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,WhatsApp Bot,885947d690,9,2026-12,1,0,0
+249,6,3,3,2026-01-18,24,1301.92,0,0,0,48,padrao,2013,148947,26,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,WhatsApp Bot,3b1bbb8b0f,13,2026-01,0,0,0
+93,6,3,3,2026-12-14,11,1157.28,0,2,0,64,padrao,2010,101254,170,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,WhatsApp Bot,2a8a69159f,16,2026-12,0,0,0
+182,2,3,3,2026-01-17,2,704.88,1,0,0,22,clube_tech,2025,35236,853,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,ada61cd954,1,2026-01,0,1,1
+127,2,3,3,2026-01-30,13,1324.59,0,0,0,41,padrao,2008,96342,120,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,917808ba8e,18,2026-01,0,0,1
+205,2,3,3,2026-07-21,11,1015.8,1,0,0,51,padrao,2019,68051,454,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,e5f6a08c22,7,2026-07,0,0,1
+183,2,3,3,2026-07-07,3,1661.54,1,2,0,23,padrao,2010,171918,159,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,73b8df7eb8,16,2026-07,0,0,1
+26,2,3,3,2026-12-25,21,972.89,0,1,1,47,clube_tech,2012,157752,120,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,827e5b9211,14,2026-12,0,1,1
+217,2,3,3,2026-12-24,7,578.83,1,0,0,55,clube_tech,2021,41866,873,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,b38f097e51,5,2026-12,0,1,1
+191,2,3,3,2026-09-22,10,875.64,0,0,1,42,padrao,2020,50243,490,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,56493125ee,6,2026-09,0,0,1
+202,4,3,3,2026-01-09,3,615.38,0,0,0,30,clube_tech,2019,47111,466,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,4a33ac1061,7,2026-01,0,1,1
+8,4,3,3,2026-02-11,3,1631.17,1,0,0,28,padrao,2016,165316,39,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,826bc1d9e2,10,2026-02,0,0,1
+29,4,3,3,2026-03-26,13,1001.55,0,1,1,22,padrao,2021,54540,183,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,039102c2dd,5,2026-03,0,0,1
+189,4,3,3,2026-09-10,8,829.21,1,1,0,64,clube_tech,2019,100961,208,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,010f73aaba,7,2026-09,0,1,1
+122,4,3,3,2026-05-08,11,1560.3,0,2,1,40,padrao,2011,144376,39,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,9e9c478784,15,2026-05,0,0,1
+54,4,3,3,2026-11-15,24,1305.96,1,1,0,46,padrao,2011,130909,178,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,bcc4c6e7ca,15,2026-11,0,0,1
+213,4,3,3,2026-07-03,7,923.63,1,0,0,35,padrao,2020,53820,186,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,9f92b26db4,6,2026-07,0,0,1
+227,4,3,3,2026-06-23,7,1518.23,0,0,1,25,padrao,2009,135600,195,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,WhatsApp Bot,a4ca987dd2,17,2026-06,0,0,1
+119,5,3,3,2026-02-11,19,1705.61,1,0,0,27,padrao,2013,179471,198,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,WhatsApp Bot,2ae1db056b,13,2026-02,0,0,0
+68,5,3,3,2026-02-04,15,902.34,0,0,1,49,padrao,2012,99835,211,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,WhatsApp Bot,a00faa53e8,14,2026-02,0,0,0
+1,5,3,3,2026-02-22,2,635.55,0,0,0,42,clube_tech,2026,18102,610,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,WhatsApp Bot,8581dcbd5d,0,2026-02,0,1,0
+98,3,3,3,2026-05-23,11,385.59,1,0,0,22,clube_tech,2018,70945,225,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,56408b47a2,8,2026-05,0,1,1
+98,3,3,3,2026-08-24,16,1134.96,1,0,0,22,clube_tech,2018,70945,225,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,56408b47a2,8,2026-08,0,1,1
+249,3,3,3,2026-04-27,12,1134.96,1,1,1,48,padrao,2013,148947,26,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,3b1bbb8b0f,13,2026-04,0,0,1
+166,3,3,3,2026-02-23,3,1221.51,0,0,0,28,padrao,2008,96759,160,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,8f29f0ab72,18,2026-02,0,0,1
+183,3,3,3,2026-02-07,18,1653.07,0,0,1,23,padrao,2010,171918,159,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,73b8df7eb8,16,2026-02,0,0,1
+8,3,3,3,2026-03-20,18,1619.15,0,0,1,28,padrao,2016,165316,39,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,826bc1d9e2,10,2026-03,0,0,1
+18,3,3,3,2026-05-07,8,898.54,0,1,1,40,padrao,2017,70945,408,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,c951cefa00,9,2026-05,0,0,1
+157,3,3,3,2026-07-22,3,1270.86,1,0,0,61,padrao,2020,113244,488,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,434abf5618,6,2026-07,0,0,1
+192,3,3,3,2026-03-30,8,1580.58,1,0,0,38,padrao,2012,173411,106,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,5ca9658b36,14,2026-03,0,0,1
+141,3,3,3,2026-11-19,18,1226.97,1,0,0,51,padrao,2014,95922,183,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,ebc7321452,12,2026-11,0,0,1
+52,3,3,3,2026-06-24,18,1744.99,1,0,0,23,padrao,2012,183092,184,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,e46b9c41d2,14,2026-06,0,0,1
+56,3,3,3,2026-12-23,5,1261.82,0,0,1,40,padrao,2014,110485,214,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,WhatsApp Bot,2a67b5348b,12,2026-12,0,0,1
+119,1,3,3,2026-08-15,20,1573.47,1,1,1,27,padrao,2013,179471,198,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,2ae1db056b,13,2026-08,0,0,1
+188,1,3,3,2026-12-25,7,1122.08,1,2,0,30,padrao,2021,105774,380,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,1d698dd21d,5,2026-12,0,0,1
+22,1,3,3,2026-08-16,2,645.88,1,2,0,26,clube_tech,2024,68156,696,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,c261a6e521,2,2026-08,0,1,1
+166,1,3,3,2026-07-13,4,1127.43,0,0,1,28,padrao,2008,96759,160,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,8f29f0ab72,18,2026-07,0,0,1
+175,1,3,3,2026-12-11,10,772.59,1,1,0,44,clube_tech,2016,108230,233,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,44b37098de,10,2026-12,0,1,1
+18,1,3,3,2026-07-08,11,867.99,1,2,0,40,padrao,2017,70945,408,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,c951cefa00,9,2026-07,0,0,1
+70,1,3,3,2026-09-22,16,1577.47,0,1,1,49,padrao,2010,140445,101,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,475ba6da16,16,2026-09,0,0,1
+130,1,3,3,2026-04-16,7,1161.51,1,0,0,32,padrao,2014,110441,255,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,f6d944fbd0,12,2026-04,0,0,1
+34,1,3,3,2026-06-25,8,1209.45,0,1,1,61,padrao,2009,122350,100,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,WhatsApp Bot,2cdae2a1d8,17,2026-06,0,0,1
+81,7,3,3,2026-11-21,13,1482.91,0,1,1,22,padrao,2008,140543,51,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,WhatsApp Bot,20ecd714da,18,2026-11,0,0,0
+195,6,2,3,2026-10-13,4,402.37,0,0,0,66,clube_tech,2019,47737,918,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,57290675f4,7,2026-10,1,1,0
+62,2,2,3,2026-09-27,11,663.45,1,0,0,57,padrao,2021,42354,469,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,381296fa73,5,2026-09,1,0,1
+20,2,2,3,2026-06-04,1,352.02,1,0,0,55,clube_tech,2026,19805,567,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,8b32436dc6,0,2026-06,1,1,1
+60,2,2,3,2026-11-18,4,244.46,1,0,0,65,clube_tech,2023,34700,766,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,f92a664f8a,3,2026-11,1,1,1
+37,2,2,3,2026-02-11,10,588.89,1,0,0,57,padrao,2020,50756,906,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,639578d5ba,6,2026-02,1,0,1
+99,2,2,3,2026-02-17,11,420.09,0,0,1,35,clube_tech,2020,58892,860,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,2a0ba76f31,6,2026-02,1,1,1
+41,2,2,3,2026-11-13,1,265.61,1,1,0,46,clube_tech,2021,33352,735,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,ea25541d9e,5,2026-11,1,1,1
+111,2,2,3,2026-10-18,1,241.63,1,2,0,43,clube_tech,2020,24910,713,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,15eba27200,6,2026-10,1,1,1
+232,2,2,3,2026-11-22,16,994.74,0,0,0,28,padrao,2019,107211,238,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,2c231b75a8,7,2026-11,1,0,1
+167,2,2,3,2026-10-02,9,256.55,1,0,0,40,clube_tech,2024,14079,607,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,99a845e420,2,2026-10,1,1,1
+211,4,2,3,2026-05-30,2,561.69,0,0,1,47,clube_tech,2020,72935,445,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,bb933110da,6,2026-05,1,1,1
+207,4,2,3,2026-07-16,9,279.93,1,1,0,33,clube_tech,2024,56623,665,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,a819a9ee43,2,2026-07,1,1,1
+9,4,2,3,2026-01-06,6,904.09,0,0,0,67,padrao,2021,100766,322,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,d4a566aeed,5,2026-01,1,0,1
+201,4,2,3,2026-06-25,15,461.71,1,0,0,40,padrao,2016,76987,380,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,0b58505be2,10,2026-06,1,0,1
+37,4,2,3,2026-04-15,7,631.71,0,0,1,57,padrao,2020,50756,906,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,639578d5ba,6,2026-04,1,0,1
+17,4,2,3,2026-02-16,8,595.41,1,0,0,63,padrao,2024,38258,594,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,59a67042b1,2,2026-02,1,0,1
+7,4,2,3,2026-08-05,2,384.45,1,0,0,47,clube_tech,2021,62993,858,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,3eda9a6310,5,2026-08,1,1,1
+12,5,2,3,2026-12-05,14,1226.53,1,1,0,63,padrao,2013,148006,73,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,9c3d69563d,13,2026-12,1,0,0
+32,5,2,3,2026-05-08,7,297.8,1,0,0,56,clube_tech,2022,38144,866,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,567710650a,4,2026-05,1,1,0
+207,3,2,3,2026-01-03,1,436.51,1,0,0,33,clube_tech,2024,56623,665,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,a819a9ee43,2,2026-01,1,1,1
+223,3,2,3,2026-11-17,6,195.42,1,1,0,50,clube_tech,2024,20436,685,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,164fbb9dd6,2,2026-11,1,1,1
+33,3,2,3,2026-02-05,6,415.77,1,0,0,64,padrao,2023,50155,772,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,528e0bf332,3,2026-02,1,0,1
+33,3,2,3,2026-04-30,1,563.85,1,0,0,64,padrao,2023,50155,772,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,528e0bf332,3,2026-04,1,0,1
+30,3,2,3,2026-09-18,1,213.01,1,0,0,37,clube_tech,2025,42977,946,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,c4702a5447,1,2026-09,1,1,1
+32,3,2,3,2026-11-26,6,461.71,1,0,0,56,clube_tech,2022,38144,866,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,567710650a,4,2026-11,1,1,1
+92,3,2,3,2026-10-29,14,653.08,1,2,0,55,padrao,2019,59388,384,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,2f8e41dd21,7,2026-10,1,0,1
+125,1,2,3,2026-02-09,7,399.11,1,0,0,27,clube_tech,2020,71383,459,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,e02d035b61,6,2026-02,1,1,1
+225,1,2,3,2026-01-22,9,319.49,0,0,1,60,clube_tech,2022,24676,514,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,ae9ff7097f,4,2026-01,1,1,1
+23,1,2,3,2026-04-25,11,274.06,1,0,0,47,clube_tech,2026,15506,934,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,8419584b8a,0,2026-04,1,1,1
+76,1,2,3,2026-02-13,13,792.12,0,1,1,22,padrao,2018,85943,490,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,c914c07aad,8,2026-02,1,0,1
+175,1,2,3,2026-10-02,16,538.11,1,1,0,44,clube_tech,2016,108230,233,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,44b37098de,10,2026-10,1,1,1
+164,7,2,3,2026-03-10,14,460.23,0,0,0,28,clube_tech,2014,91163,356,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,5ed59b601b,12,2026-03,1,1,0
+79,7,2,3,2026-07-15,11,460.99,0,0,1,40,clube_tech,2019,60212,527,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,f63068de60,7,2026-07,1,1,0
+4,7,2,3,2026-04-07,10,714.82,0,1,1,43,padrao,2020,80777,306,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,013de38b7a,6,2026-04,1,0,0
+41,7,2,3,2026-02-24,8,304.65,0,0,0,46,clube_tech,2021,33352,735,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,WhatsApp Bot,ea25541d9e,5,2026-02,1,1,0
+127,6,4,4,2026-10-31,14,1623.4,0,1,0,41,padrao,2008,96342,120,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,917808ba8e,18,2026-10,0,0,0
+184,6,4,4,2026-11-10,23,1514.59,0,0,0,58,padrao,2013,96279,156,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,911a7b49c5,13,2026-11,0,0,0
+208,6,4,4,2026-08-23,9,1262.76,0,2,0,52,padrao,2018,56344,394,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,2787305f79,8,2026-08,0,0,0
+28,6,4,4,2026-05-22,9,1046.76,0,1,1,52,clube_tech,2015,68289,326,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,2594208571,11,2026-05,0,1,0
+135,6,4,4,2026-10-11,23,1933.31,0,1,0,63,padrao,2016,138303,91,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,3fb4130af4,10,2026-10,0,0,0
+243,2,4,4,2026-07-03,7,1217.01,0,0,0,45,clube_tech,2013,175199,152,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Telefone/Balcão,543d13c26c,13,2026-07,0,1,1
+67,8,4,4,2026-01-22,8,876.49,0,0,0,47,clube_tech,2026,31129,765,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,a9be7f4791,0,2026-01,0,1,0
+57,8,4,4,2026-01-29,11,983.99,0,0,1,49,clube_tech,2024,70425,597,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,fab36c607d,2,2026-01,0,1,0
+12,8,4,4,2026-08-12,4,1895.38,0,0,0,63,padrao,2013,148006,73,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,9c3d69563d,13,2026-08,0,0,0
+171,8,4,4,2026-04-29,10,1655.34,1,0,0,25,padrao,2014,97487,234,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,1321dd9327,12,2026-04,0,0,0
+75,4,4,4,2026-06-20,14,1403.27,1,2,0,34,padrao,2014,63017,284,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,Telefone/Balcão,6246f2f8d9,12,2026-06,0,0,1
+105,5,4,4,2026-09-25,20,2054.27,0,0,1,24,padrao,2014,179717,126,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,e7f698be3f,12,2026-09,0,0,0
+212,5,4,4,2026-07-21,9,1017.58,1,0,0,38,padrao,2020,70945,265,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,086c5634ec,6,2026-07,0,0,0
+221,5,4,4,2026-09-04,8,1386.2,0,2,0,34,padrao,2018,93543,275,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,5768c464d3,8,2026-09,0,0,0
+35,5,4,4,2026-08-28,8,1968.21,0,1,0,50,padrao,2009,152458,124,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,e8b2fa426b,17,2026-08,0,0,0
+162,3,4,4,2026-11-21,13,986.2,0,3,1,28,clube_tech,2017,90765,340,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,Telefone/Balcão,c153ecd3a0,9,2026-11,0,1,1
+100,3,4,4,2026-06-29,7,1052.18,1,0,0,43,clube_tech,2025,74519,799,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,Telefone/Balcão,41e8723dea,1,2026-06,0,1,1
+96,1,4,4,2026-01-09,2,1311.71,1,0,0,48,padrao,2018,73732,301,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,Telefone/Balcão,ec4c4904d4,8,2026-01,0,0,1
+78,1,4,4,2026-11-09,11,930.96,1,0,0,44,padrao,2023,15636,614,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,Telefone/Balcão,6f31937da6,3,2026-11,0,0,1
+25,7,4,4,2026-07-30,16,1049.17,0,1,1,51,clube_tech,2019,105403,383,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,ca6b2e6f11,7,2026-07,0,1,0
+10,7,4,4,2026-07-12,16,1422.69,0,1,1,23,padrao,2021,55966,230,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,9d981ad734,5,2026-07,0,0,0
+118,7,4,4,2026-09-16,3,831.97,0,0,0,23,clube_tech,2022,26043,524,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,6407d06076,4,2026-09,0,1,0
+31,7,4,4,2026-04-24,3,1834.06,0,0,0,53,padrao,2016,111387,331,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,7aed4f7c9c,10,2026-04,0,0,0
+52,7,4,4,2026-09-18,23,1963.27,0,0,0,23,padrao,2012,183092,184,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Telefone/Balcão,e46b9c41d2,14,2026-09,0,0,0
+77,6,6,4,2026-08-13,11,1203.26,0,1,0,38,padrao,2012,104860,121,Centro Automotivo Gama,Gama,4,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,d34a2697a9,14,2026-08,0,0,0
+187,6,6,4,2026-11-07,21,1084.04,0,0,1,44,padrao,2008,123529,134,Centro Automotivo Gama,Gama,4,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,8f3d9ba6b2,18,2026-11,0,0,0
+199,8,6,4,2026-12-08,4,1244.58,0,3,0,55,padrao,2014,118150,171,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,d5bc5c6899,12,2026-12,0,0,0
+174,8,6,4,2026-05-09,10,864.96,1,1,1,29,padrao,2019,57368,696,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,26f700c1f0,7,2026-05,0,0,0
+209,8,6,4,2026-09-05,1,407.48,0,0,1,37,clube_tech,2024,17319,474,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,8a5ae356db,2,2026-09,0,1,0
+26,8,6,4,2026-02-13,11,868.56,1,0,0,47,clube_tech,2012,157752,120,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,827e5b9211,14,2026-02,0,1,0
+204,8,6,4,2026-09-30,8,1295.58,0,2,0,24,padrao,2009,129020,127,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,b2db317f42,17,2026-09,0,0,0
+221,8,6,4,2026-08-25,3,1046.36,0,1,1,34,padrao,2018,93543,275,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,5768c464d3,8,2026-08,0,0,0
+120,8,6,4,2026-05-20,16,757.14,0,0,0,23,padrao,2020,55954,205,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,a7482adffd,6,2026-05,0,0,0
+148,5,6,4,2026-02-24,5,678.28,0,0,0,57,padrao,2015,59153,217,Box Guará Express,Guará,4,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,b47ea48c60,11,2026-02,0,0,0
+118,5,6,4,2026-10-09,4,378.98,0,0,0,23,clube_tech,2022,26043,524,Box Guará Express,Guará,4,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,6407d06076,4,2026-10,0,1,0
+22,7,6,4,2026-01-27,11,538.82,0,0,0,26,clube_tech,2024,68156,696,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,c261a6e521,2,2026-01,0,1,0
+160,7,6,4,2026-06-22,2,1098.63,1,1,1,48,padrao,2015,81368,307,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,38c83f05e7,11,2026-06,0,0,0
+49,7,6,4,2026-03-16,11,791.58,0,0,0,64,padrao,2016,51801,418,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Telefone/Balcão,96fcc05513,10,2026-03,0,0,0
+207,6,1,4,2026-02-18,4,750.99,0,0,1,33,clube_tech,2024,56623,665,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,a819a9ee43,2,2026-02,1,1,0
+182,6,1,4,2026-12-21,5,714.47,0,0,0,22,clube_tech,2025,35236,853,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,ada61cd954,1,2026-12,1,1,0
+210,6,1,4,2026-08-16,6,1162.0,0,0,0,33,padrao,2025,72986,859,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,1e4a06d425,1,2026-08,1,0,0
+164,2,1,4,2026-01-05,6,818.16,1,0,0,28,clube_tech,2014,91163,356,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,5ed59b601b,12,2026-01,1,1,1
+174,2,1,4,2026-01-13,5,805.51,0,0,1,29,padrao,2019,57368,696,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,26f700c1f0,7,2026-01,1,0,1
+201,2,1,4,2026-01-14,16,1153.35,1,0,0,40,padrao,2016,76987,380,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,0b58505be2,10,2026-01,1,0,1
+206,2,1,4,2026-08-17,8,799.42,1,0,0,38,clube_tech,2020,48408,760,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,35a54ae969,6,2026-08,1,1,1
+168,2,1,4,2026-02-17,7,679.5,1,0,0,66,clube_tech,2023,36861,593,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,70b95bf325,3,2026-02,1,1,1
+221,2,1,4,2026-11-07,3,1246.72,0,2,0,34,padrao,2018,93543,275,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,5768c464d3,8,2026-11,1,0,1
+138,2,1,4,2026-06-14,15,1276.81,1,0,0,23,padrao,2019,81455,283,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,c506901bc2,7,2026-06,1,0,1
+158,2,1,4,2026-05-17,18,1678.79,0,0,0,47,padrao,2016,135738,82,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,11356976a5,10,2026-05,1,0,1
+20,8,1,4,2026-04-10,6,738.72,0,0,0,55,clube_tech,2026,19805,567,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,8b32436dc6,0,2026-04,1,1,0
+89,8,1,4,2026-11-03,7,1716.82,0,0,0,54,padrao,2015,137318,49,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,7a18aad68a,11,2026-11,1,0,0
+218,8,1,4,2026-04-14,10,1279.79,0,0,1,44,padrao,2017,85998,194,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,b058e14c83,9,2026-04,1,0,0
+17,8,1,4,2026-10-09,2,919.42,0,1,0,63,padrao,2024,38258,594,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,59a67042b1,2,2026-10,1,0,0
+101,8,1,4,2026-10-16,4,624.94,0,0,0,38,clube_tech,2020,25568,457,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,d79bc1ab77,6,2026-10,1,1,0
+162,8,1,4,2026-04-20,9,880.47,0,2,1,28,clube_tech,2017,90765,340,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,c153ecd3a0,9,2026-04,1,1,0
+217,8,1,4,2026-07-03,7,683.18,0,0,0,55,clube_tech,2021,41866,873,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,b38f097e51,5,2026-07,1,1,0
+14,4,1,4,2026-04-19,6,620.37,1,1,0,65,clube_tech,2023,33606,645,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,60936fd833,3,2026-04,1,1,1
+152,4,1,4,2026-10-04,9,1095.1,0,1,1,26,padrao,2026,65028,777,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,38519ef38f,0,2026-10,1,0,1
+43,4,1,4,2026-11-04,8,611.18,1,0,0,57,clube_tech,2022,19400,852,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,d4c97b11f8,4,2026-11,1,1,1
+201,5,1,4,2026-03-10,6,1215.54,0,0,0,40,padrao,2016,76987,380,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,0b58505be2,10,2026-03,1,0,0
+125,5,1,4,2026-01-15,4,700.2,1,0,0,27,clube_tech,2020,71383,459,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,e02d035b61,6,2026-01,1,1,0
+132,5,1,4,2026-01-24,5,1074.73,0,0,0,29,padrao,2021,53832,678,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,773f6e9daa,5,2026-01,1,0,0
+195,5,1,4,2026-02-15,6,708.71,0,0,0,66,clube_tech,2019,47737,918,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,57290675f4,7,2026-02,1,1,0
+240,5,1,4,2026-06-21,5,907.65,0,0,0,24,clube_tech,2021,70331,478,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,e94c75aec4,5,2026-06,1,1,0
+28,5,1,4,2026-05-10,16,789.31,0,0,1,52,clube_tech,2015,68289,326,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,2594208571,11,2026-05,1,1,0
+193,5,1,4,2026-05-03,15,1553.56,0,0,0,43,padrao,2012,146226,76,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,ca1778e891,14,2026-05,1,0,0
+145,5,1,4,2026-06-27,7,532.01,0,0,1,57,clube_tech,2023,18359,885,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,07b88269a1,3,2026-06,1,1,0
+80,3,1,4,2026-02-05,9,860.07,1,0,0,22,clube_tech,2021,65932,654,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,2d12f5d8aa,5,2026-02,1,1,1
+24,3,1,4,2026-09-26,4,627.95,0,0,0,50,clube_tech,2024,70945,518,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,8e9c255456,2,2026-09,1,1,1
+163,1,1,4,2026-04-19,6,1133.75,1,1,0,64,padrao,2019,64097,335,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,03785e5b83,7,2026-04,1,0,1
+208,1,1,4,2026-04-18,5,966.53,1,1,0,52,padrao,2018,56344,394,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,2787305f79,8,2026-04,1,0,1
+38,1,1,4,2026-05-28,1,559.8,1,0,0,56,clube_tech,2019,29506,945,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,58164cb2ed,7,2026-05,1,1,1
+112,1,1,4,2026-06-24,5,624.69,1,0,0,65,clube_tech,2021,27913,874,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Telefone/Balcão,2843bb26ed,5,2026-06,1,1,1
+196,7,1,4,2026-01-18,11,701.19,0,0,0,67,clube_tech,2026,32609,759,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,fe8aa843db,0,2026-01,1,1,0
+160,7,1,4,2026-02-16,12,1327.47,1,0,0,48,padrao,2015,81368,307,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,38c83f05e7,11,2026-02,1,0,0
+118,7,1,4,2026-05-28,9,748.04,0,0,0,23,clube_tech,2022,26043,524,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,6407d06076,4,2026-05,1,1,0
+4,7,1,4,2026-02-18,13,1225.66,1,0,1,43,padrao,2020,80777,306,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,013de38b7a,6,2026-02,1,0,0
+133,7,1,4,2026-03-05,8,674.51,0,0,0,51,clube_tech,2021,33204,614,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,1634502348,5,2026-03,1,1,0
+150,7,1,4,2026-05-03,10,580.79,0,0,0,47,clube_tech,2023,19783,895,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,a23e126e17,3,2026-05,1,1,0
+162,7,1,4,2026-04-01,8,1011.07,0,1,1,28,clube_tech,2017,90765,340,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Telefone/Balcão,c153ecd3a0,9,2026-04,1,1,0
+64,6,5,4,2026-03-02,1,263.53,0,0,0,24,clube_tech,2026,53430,890,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,709295ed51,0,2026-03,1,1,0
+123,6,5,4,2026-03-05,4,251.52,0,0,0,22,clube_tech,2020,24941,769,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,94e38467a5,6,2026-03,1,1,0
+123,6,5,4,2026-10-11,6,120.0,0,0,0,22,clube_tech,2020,24941,769,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,94e38467a5,6,2026-10,1,1,0
+64,2,5,4,2026-11-24,10,404.68,1,1,0,24,clube_tech,2026,53430,890,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,709295ed51,0,2026-11,1,1,1
+2,2,5,4,2026-02-17,6,1055.45,1,0,0,39,padrao,2016,127745,73,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,680d8f1b15,10,2026-02,1,0,1
+150,2,5,4,2026-08-26,7,120.0,1,0,0,47,clube_tech,2023,19783,895,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,a23e126e17,3,2026-08,1,1,1
+211,8,5,4,2026-06-03,14,383.83,0,1,0,47,clube_tech,2020,72935,445,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,bb933110da,6,2026-06,1,1,0
+197,8,5,4,2026-01-09,6,802.72,1,0,0,57,padrao,2016,98276,328,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,1063bf342c,10,2026-01,1,0,0
+17,8,5,4,2026-11-11,5,599.32,0,1,0,63,padrao,2024,38258,594,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,59a67042b1,2,2026-11,1,0,0
+120,4,5,4,2026-03-28,2,407.06,1,0,0,23,padrao,2020,55954,205,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,a7482adffd,6,2026-03,1,0,1
+130,4,5,4,2026-09-06,5,902.89,1,0,0,32,padrao,2014,110441,255,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,f6d944fbd0,12,2026-09,1,0,1
+96,5,5,4,2026-06-08,12,864.83,0,0,0,48,padrao,2018,73732,301,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,ec4c4904d4,8,2026-06,1,0,0
+231,5,5,4,2026-08-16,21,1040.58,0,1,0,67,padrao,2015,124757,96,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,bf73efd016,11,2026-08,1,0,0
+3,5,5,4,2026-08-02,7,650.01,0,0,1,61,padrao,2019,81631,293,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,2ec8cff73b,7,2026-08,1,0,0
+161,5,5,4,2026-11-05,9,301.03,0,1,0,65,clube_tech,2021,25490,631,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,d46cc085b9,5,2026-11,1,1,0
+50,5,5,4,2026-08-11,6,382.26,0,0,1,31,clube_tech,2020,47307,850,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,54896669ae,6,2026-08,1,1,0
+238,3,5,4,2026-04-01,10,259.37,1,0,0,45,clube_tech,2021,40831,676,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,c49c6ec52b,5,2026-04,1,1,1
+172,3,5,4,2026-06-22,10,500.61,1,0,0,53,padrao,2020,46249,916,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,70b032e1be,6,2026-06,1,0,1
+21,7,5,4,2026-01-31,17,571.67,0,1,1,61,padrao,2018,48343,368,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,7449fabcc0,8,2026-01,1,0,0
+180,7,5,4,2026-02-27,3,307.79,0,0,0,54,clube_tech,2025,72500,596,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,644dce1ac0,1,2026-02,1,1,0
+54,7,5,4,2026-12-04,14,1194.05,0,1,1,46,padrao,2011,130909,178,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,bcc4c6e7ca,15,2026-12,1,0,0
+169,7,5,4,2026-07-22,9,216.91,0,1,0,39,clube_tech,2019,50258,624,Oficina Ceilândia Motors,Ceilândia,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Telefone/Balcão,ef508ebb03,7,2026-07,1,1,0
+246,6,3,4,2026-01-04,7,838.54,0,0,0,66,clube_tech,2010,114129,86,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,87f336cee9,16,2026-01,0,1,0
+250,6,3,4,2026-08-16,13,1465.16,0,0,0,66,padrao,2016,144138,50,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,33bc0494d0,10,2026-08,0,0,0
+40,6,3,4,2026-06-11,3,1070.93,0,1,0,58,padrao,2017,81208,362,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,6aec6b80b2,9,2026-06,0,0,0
+170,6,3,4,2026-10-22,6,1077.37,0,2,0,49,padrao,2014,71737,401,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,5722d6d02c,12,2026-10,0,0,0
+147,6,3,4,2026-11-20,16,855.18,0,0,0,66,padrao,2015,61478,294,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,fb25d7cac7,11,2026-11,0,0,0
+163,8,3,4,2026-01-17,2,1047.42,0,0,0,64,padrao,2019,64097,335,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,03785e5b83,7,2026-01,0,0,0
+127,8,3,4,2026-02-16,5,1311.76,0,0,1,41,padrao,2008,96342,120,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,917808ba8e,18,2026-02,0,0,0
+107,8,3,4,2026-05-06,8,1077.63,0,2,1,36,padrao,2021,83518,207,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,45b81ee86e,5,2026-05,0,0,0
+24,8,3,4,2026-04-03,8,558.85,0,0,0,50,clube_tech,2024,70945,518,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,8e9c255456,2,2026-04,0,1,0
+121,8,3,4,2026-08-12,15,1160.63,1,1,0,65,padrao,2012,101469,173,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,23eb889b55,14,2026-08,0,0,0
+218,4,3,4,2026-12-10,15,1049.7,0,1,1,44,padrao,2017,85998,194,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,Telefone/Balcão,b058e14c83,9,2026-12,0,0,1
+21,5,3,4,2026-05-15,11,1134.96,0,3,1,61,padrao,2018,48343,368,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,7449fabcc0,8,2026-05,0,0,0
+220,5,3,4,2026-01-31,17,1677.33,0,0,1,66,padrao,2009,169038,189,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,677ddc64c5,17,2026-01,0,0,0
+3,5,3,4,2026-02-21,4,1074.41,0,0,0,61,padrao,2019,81631,293,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,2ec8cff73b,7,2026-02,0,0,0
+108,5,3,4,2026-12-13,7,918.66,0,2,0,38,clube_tech,2014,101229,145,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,80b33530f5,12,2026-12,0,1,0
+130,5,3,4,2026-07-25,7,1204.32,0,0,0,32,padrao,2014,110441,255,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,f6d944fbd0,12,2026-07,0,0,0
+116,5,3,4,2026-06-02,8,1175.08,0,1,0,45,padrao,2014,108046,150,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,bd96bffa6d,12,2026-06,0,0,0
+147,5,3,4,2026-05-07,17,995.37,0,0,0,66,padrao,2015,61478,294,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,fb25d7cac7,11,2026-05,0,0,0
+19,5,3,4,2026-11-23,11,821.85,0,1,0,44,clube_tech,2020,111617,301,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,7672649886,6,2026-11,0,1,0
+53,5,3,4,2026-07-29,7,1730.96,0,0,0,29,padrao,2008,178285,164,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Telefone/Balcão,b9f1406174,18,2026-07,0,0,0
+68,3,3,4,2026-05-23,20,1194.67,1,2,1,49,padrao,2012,99835,211,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Telefone/Balcão,a00faa53e8,14,2026-05,0,0,1
+162,3,3,4,2026-03-18,6,672.1,0,0,1,28,clube_tech,2017,90765,340,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Telefone/Balcão,c153ecd3a0,9,2026-03,0,1,1
+232,3,3,4,2026-06-23,13,1235.03,1,0,0,28,padrao,2019,107211,238,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Telefone/Balcão,2c231b75a8,7,2026-06,0,0,1
+220,1,3,4,2026-10-29,20,1580.48,0,1,1,66,padrao,2009,169038,189,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,Telefone/Balcão,677ddc64c5,17,2026-10,0,0,1
+134,1,3,4,2026-07-19,6,987.22,1,0,0,35,padrao,2020,71965,581,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,Telefone/Balcão,f9585bb908,6,2026-07,0,0,1
+242,7,3,4,2026-01-09,4,1596.6,0,0,0,61,padrao,2016,159772,158,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,88e0c74861,10,2026-01,0,0,0
+188,7,3,4,2026-04-01,2,1186.23,0,1,0,30,padrao,2021,105774,380,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,1d698dd21d,5,2026-04,0,0,0
+22,7,3,4,2026-12-10,1,700.87,0,2,0,26,clube_tech,2024,68156,696,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,c261a6e521,2,2026-12,0,1,0
+79,7,3,4,2026-01-27,10,787.87,1,0,0,40,clube_tech,2019,60212,527,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,f63068de60,7,2026-01,0,1,0
+236,7,3,4,2026-09-17,13,669.29,0,2,0,44,clube_tech,2014,91600,278,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,01aba78b35,12,2026-09,0,1,0
+94,7,3,4,2026-03-19,10,568.16,0,0,0,52,clube_tech,2016,56637,187,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,ef8e1d8e41,10,2026-03,0,1,0
+8,7,3,4,2026-09-26,18,1471.37,0,3,1,28,padrao,2016,165316,39,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,826bc1d9e2,10,2026-09,0,0,0
+192,7,3,4,2026-06-28,3,1749.09,1,1,0,38,padrao,2012,173411,106,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,5ca9658b36,14,2026-06,0,0,0
+161,7,3,4,2026-09-18,1,538.44,1,0,1,65,clube_tech,2021,25490,631,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,d46cc085b9,5,2026-09,0,1,0
+135,7,3,4,2026-05-06,4,1588.33,0,0,1,63,padrao,2016,138303,91,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Telefone/Balcão,3fb4130af4,10,2026-05,0,0,0
+188,6,2,4,2026-01-17,6,1017.14,0,0,0,30,padrao,2021,105774,380,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,1d698dd21d,5,2026-01,1,0,0
+73,6,2,4,2026-06-05,8,368.87,0,0,0,39,clube_tech,2026,58318,626,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,68affbd879,0,2026-06,1,1,0
+76,6,2,4,2026-07-08,5,461.71,0,2,0,22,padrao,2018,85943,490,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,c914c07aad,8,2026-07,1,0,0
+39,6,2,4,2026-06-07,5,506.18,0,0,0,60,clube_tech,2021,104031,330,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,a81cc8bc47,5,2026-06,1,1,0
+189,6,2,4,2026-04-28,16,451.1,0,0,1,64,clube_tech,2019,100961,208,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,010f73aaba,7,2026-04,1,1,0
+50,6,2,4,2026-07-08,8,512.27,0,0,0,31,clube_tech,2020,47307,850,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,54896669ae,6,2026-07,1,1,0
+139,2,2,4,2026-10-14,5,329.03,0,1,1,27,clube_tech,2024,39202,840,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,e50cb8ed1d,2,2026-10,1,1,1
+102,2,2,4,2026-11-25,10,549.31,0,1,1,36,padrao,2020,45055,393,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d644312159,6,2026-11,1,0,1
+72,8,2,4,2026-12-04,3,411.37,0,1,0,66,padrao,2023,13015,738,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,cfea95be9e,3,2026-12,1,0,0
+62,8,2,4,2026-05-08,5,502.61,1,0,0,57,padrao,2021,42354,469,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,381296fa73,5,2026-05,1,0,0
+202,8,2,4,2026-06-26,6,317.87,0,0,0,30,clube_tech,2019,47111,466,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,4a33ac1061,7,2026-06,1,1,0
+64,8,2,4,2026-05-06,4,422.01,0,0,0,24,clube_tech,2026,53430,890,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,709295ed51,0,2026-05,1,1,0
+195,8,2,4,2026-11-08,7,426.58,0,0,0,66,clube_tech,2019,47737,918,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,57290675f4,7,2026-11,1,1,0
+184,8,2,4,2026-05-01,15,1112.86,0,0,0,58,padrao,2013,96279,156,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,911a7b49c5,13,2026-05,1,0,0
+59,8,2,4,2026-07-30,1,249.48,1,0,1,46,clube_tech,2019,29312,871,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,5ee71b5651,7,2026-07,1,1,0
+101,8,2,4,2026-03-10,11,302.83,1,0,0,38,clube_tech,2020,25568,457,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d79bc1ab77,6,2026-03,1,1,0
+104,8,2,4,2026-06-12,11,717.83,0,0,1,47,padrao,2019,60034,491,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,2d325c7df9,7,2026-06,1,0,0
+18,4,2,4,2026-02-23,9,733.76,1,1,0,40,padrao,2017,70945,408,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,c951cefa00,9,2026-02,1,0,1
+171,4,2,4,2026-12-10,8,783.04,1,0,0,25,padrao,2014,97487,234,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,1321dd9327,12,2026-12,1,0,1
+213,4,2,4,2026-07-16,17,479.93,0,0,1,35,padrao,2020,53820,186,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,9f92b26db4,6,2026-07,1,0,1
+9,5,2,4,2026-11-10,12,897.94,1,1,0,67,padrao,2021,100766,322,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d4a566aeed,5,2026-11,1,0,0
+131,5,2,4,2026-06-08,2,719.98,0,1,0,22,padrao,2021,81159,239,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,f92b49573f,5,2026-06,1,0,0
+148,5,2,4,2026-06-04,16,697.35,0,1,0,57,padrao,2015,59153,217,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,b47ea48c60,11,2026-06,1,0,0
+205,5,2,4,2026-12-01,12,635.54,1,1,1,51,padrao,2019,68051,454,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,e5f6a08c22,7,2026-12,1,0,0
+233,5,2,4,2026-06-23,4,732.07,0,0,0,50,padrao,2020,83197,422,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d25c4da8e7,6,2026-06,1,0,0
+208,5,2,4,2026-06-04,10,695.74,1,1,1,52,padrao,2018,56344,394,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,2787305f79,8,2026-06,1,0,0
+58,5,2,4,2026-09-07,11,365.58,0,1,0,62,clube_tech,2025,64224,836,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d7f14b4330,1,2026-09,1,1,0
+69,3,2,4,2026-11-05,9,341.19,1,0,1,38,clube_tech,2019,25216,950,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,eeb867d4d6,7,2026-11,1,1,1
+221,3,2,4,2026-05-20,6,874.57,1,1,0,34,padrao,2018,93543,275,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,5768c464d3,8,2026-05,1,0,1
+87,3,2,4,2026-06-06,17,934.88,0,1,1,60,padrao,2019,110215,431,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,e069a7364a,7,2026-06,1,0,1
+240,1,2,4,2026-02-07,7,399.51,1,0,0,24,clube_tech,2021,70331,478,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,e94c75aec4,5,2026-02,1,1,1
+84,1,2,4,2026-08-31,9,577.86,1,1,0,65,padrao,2023,72381,671,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d992be54e0,3,2026-08,1,0,1
+9,7,2,4,2026-09-06,10,870.58,0,0,1,67,padrao,2021,100766,322,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d4a566aeed,5,2026-09,1,0,0
+69,7,2,4,2026-12-03,6,319.07,0,1,0,38,clube_tech,2019,25216,950,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,eeb867d4d6,7,2026-12,1,1,0
+136,7,2,4,2026-01-14,10,312.41,0,0,0,35,clube_tech,2026,23954,574,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,bed898058c,0,2026-01,1,1,0
+41,7,2,4,2026-09-15,7,323.92,0,1,0,46,clube_tech,2021,33352,735,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,ea25541d9e,5,2026-09,1,1,0
+24,7,2,4,2026-04-12,6,374.32,0,0,0,50,clube_tech,2024,70945,518,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,8e9c255456,2,2026-04,1,1,0
+238,7,2,4,2026-05-29,11,432.27,0,0,0,45,clube_tech,2021,40831,676,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,c49c6ec52b,5,2026-05,1,1,0
+161,7,2,4,2026-12-28,9,275.64,0,1,0,65,clube_tech,2021,25490,631,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,d46cc085b9,5,2026-12,1,1,0
+104,7,2,4,2026-08-23,5,731.0,0,1,1,47,padrao,2019,60034,491,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Telefone/Balcão,2d325c7df9,7,2026-08,1,0,0
+76,6,4,2,2026-11-04,8,1585.99,0,2,0,22,padrao,2018,85943,490,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Site Web,c914c07aad,8,2026-11,0,0,0
+160,6,4,2,2026-09-25,3,1417.04,0,3,1,48,padrao,2015,81368,307,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Site Web,38c83f05e7,11,2026-09,0,0,0
+150,6,4,2,2026-09-29,10,793.17,0,0,0,47,clube_tech,2023,19783,895,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Site Web,a23e126e17,3,2026-09,0,1,0
+108,6,4,2,2026-07-09,8,958.92,0,1,0,38,clube_tech,2014,101229,145,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Site Web,80b33530f5,12,2026-07,0,1,0
+38,6,4,2,2026-09-17,4,909.62,0,0,0,56,clube_tech,2019,29506,945,Centro Automotivo Gama,Gama,4,basico,Suspensão,Corretiva,890.0,Site Web,58164cb2ed,7,2026-09,0,1,0
+77,2,4,2,2026-06-12,19,1709.49,0,0,1,38,padrao,2012,104860,121,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Site Web,d34a2697a9,14,2026-06,0,0,1
+2,2,4,2,2026-05-10,21,1702.39,1,0,1,39,padrao,2016,127745,73,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Site Web,680d8f1b15,10,2026-05,0,0,1
+204,2,4,2,2026-03-11,15,1659.9,0,1,1,24,padrao,2009,129020,127,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Site Web,b2db317f42,17,2026-03,0,0,1
+46,2,4,2,2026-10-06,3,1558.97,1,1,0,42,padrao,2017,105566,323,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Site Web,2c6b2ce5a6,9,2026-10,0,0,1
+28,2,4,2,2026-04-04,13,872.2,1,0,0,52,clube_tech,2015,68289,326,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Site Web,2594208571,11,2026-04,0,1,1
+108,2,4,2,2026-04-13,3,1083.22,0,0,1,38,clube_tech,2014,101229,145,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Site Web,80b33530f5,12,2026-04,0,1,1
+141,2,4,2,2026-05-30,19,1445.49,1,0,0,51,padrao,2014,95922,183,Oficina Plano Piloto,Asa Sul,6,pro,Suspensão,Corretiva,890.0,Site Web,ebc7321452,12,2026-05,0,0,1
+215,8,4,2,2026-06-29,13,1517.29,0,0,0,52,padrao,2019,96571,282,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,Site Web,053b9f6513,7,2026-06,0,0,0
+248,8,4,2,2026-08-22,14,1668.38,0,0,0,62,padrao,2016,121292,189,PitStop Sobradinho,Sobradinho,3,basico,Suspensão,Corretiva,890.0,Site Web,8ddd0406ff,10,2026-08,0,0,0
+35,4,4,2,2026-05-02,5,1791.89,0,0,1,50,padrao,2009,152458,124,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,Site Web,e8b2fa426b,17,2026-05,0,0,1
+97,4,4,2,2026-06-13,9,1046.3,0,0,1,42,clube_tech,2018,81668,201,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,Site Web,4d86e863d3,8,2026-06,0,1,1
+200,4,4,2,2026-06-10,4,1644.03,0,0,1,26,padrao,2015,116792,55,Garage Águas Claras,Águas Claras,6,pro,Suspensão,Corretiva,890.0,Site Web,3087c0ac2b,11,2026-06,0,0,1
+194,5,4,2,2026-06-12,5,1045.84,0,0,0,48,clube_tech,2021,91828,488,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,Site Web,bc1e85e447,5,2026-06,0,1,0
+227,5,4,2,2026-09-01,3,1773.93,0,1,0,25,padrao,2009,135600,195,Box Guará Express,Guará,4,basico,Suspensão,Corretiva,890.0,Site Web,a4ca987dd2,17,2026-09,0,0,0
+63,3,4,2,2026-07-24,3,1176.21,0,0,0,62,clube_tech,2008,133413,162,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,Site Web,7ae7bc919b,18,2026-07,0,1,1
+234,3,4,2,2026-04-18,11,1608.79,1,1,1,31,padrao,2016,106665,492,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,Site Web,5354a8a8ce,10,2026-04,0,0,1
+186,3,4,2,2026-07-30,3,1435.88,0,2,0,38,padrao,2015,93285,299,Mecânica Taguatinga Pro,Taguatinga,7,pro,Suspensão,Corretiva,890.0,Site Web,523714858a,11,2026-07,0,0,1
+155,1,4,2,2026-08-04,7,2070.79,0,2,1,44,padrao,2008,171589,120,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,Site Web,ac4d9d47cb,18,2026-08,0,0,1
+82,1,4,2,2026-11-18,13,906.83,1,0,0,52,clube_tech,2021,59489,429,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,Site Web,6e3f873eca,5,2026-11,0,1,1
+71,1,4,2,2026-04-07,23,1741.97,1,0,0,26,padrao,2016,160545,75,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,Site Web,d1a77cc3e2,10,2026-04,0,0,1
+243,1,4,2,2026-10-09,18,1281.98,0,0,1,45,clube_tech,2013,175199,152,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,Site Web,543d13c26c,13,2026-10,0,1,1
+56,1,4,2,2026-07-18,13,1673.97,0,0,0,40,padrao,2014,110485,214,Auto Center Asa Norte,Asa Norte,8,pro,Suspensão,Corretiva,890.0,Site Web,2a67b5348b,12,2026-07,0,0,1
+204,7,4,2,2026-12-11,12,1928.84,0,4,0,24,padrao,2009,129020,127,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Site Web,b2db317f42,17,2026-12,0,0,0
+233,7,4,2,2026-09-28,11,1608.35,0,0,0,50,padrao,2020,83197,422,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Site Web,d25c4da8e7,6,2026-09,0,0,0
+44,7,4,2,2026-08-14,21,1336.2,0,2,1,28,clube_tech,2011,149098,130,Oficina Ceilândia Motors,Ceilândia,3,basico,Suspensão,Corretiva,890.0,Site Web,0fd143f854,15,2026-08,0,1,0
+93,6,6,2,2026-03-03,24,955.18,0,0,0,64,padrao,2010,101254,170,Centro Automotivo Gama,Gama,4,basico,Diagnóstico Elétrico,Corretiva,410.0,Site Web,2a8a69159f,16,2026-03,0,0,0
+128,6,6,2,2026-07-25,7,758.3,0,0,0,30,clube_tech,2015,121614,182,Centro Automotivo Gama,Gama,4,basico,Diagnóstico Elétrico,Corretiva,410.0,Site Web,7c0a8158fc,11,2026-07,0,1,0
+175,2,6,2,2026-06-30,13,677.94,1,1,0,44,clube_tech,2016,108230,233,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,44b37098de,10,2026-06,0,1,1
+12,2,6,2,2026-12-26,10,1277.21,0,1,1,63,padrao,2013,148006,73,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,9c3d69563d,13,2026-12,0,0,1
+139,2,6,2,2026-06-06,10,484.59,1,1,0,27,clube_tech,2024,39202,840,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,e50cb8ed1d,2,2026-06,0,1,1
+122,2,6,2,2026-03-18,19,1290.52,0,0,1,40,padrao,2011,144376,39,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,9e9c478784,15,2026-03,0,0,1
+192,2,6,2,2026-04-17,10,1417.8,1,0,0,38,padrao,2012,173411,106,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,5ca9658b36,14,2026-04,0,0,1
+108,2,6,2,2026-10-16,20,550.83,0,1,1,38,clube_tech,2014,101229,145,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,80b33530f5,12,2026-10,0,1,1
+186,2,6,2,2026-07-22,10,1072.65,1,1,1,38,padrao,2015,93285,299,Oficina Plano Piloto,Asa Sul,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,523714858a,11,2026-07,0,0,1
+248,8,6,2,2026-02-21,22,1135.77,0,0,0,62,padrao,2016,121292,189,PitStop Sobradinho,Sobradinho,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Site Web,8ddd0406ff,10,2026-02,0,0,0
+113,4,6,2,2026-01-09,19,1629.07,0,0,1,47,padrao,2009,170703,78,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,664bd436a6,17,2026-01,0,0,1
+119,4,6,2,2026-12-29,13,1734.39,0,3,1,27,padrao,2013,179471,198,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,2ae1db056b,13,2026-12,0,0,1
+25,4,6,2,2026-07-21,8,717.23,1,1,0,51,clube_tech,2019,105403,383,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,ca6b2e6f11,7,2026-07,0,1,1
+85,4,6,2,2026-11-10,6,474.3,1,0,0,38,clube_tech,2026,31198,752,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,f68ce0f3bf,0,2026-11,0,1,1
+21,4,6,2,2026-11-02,16,729.57,1,4,0,61,padrao,2018,48343,368,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,7449fabcc0,8,2026-11,0,0,1
+46,4,6,2,2026-03-01,7,1163.88,1,0,0,42,padrao,2017,105566,323,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,2c6b2ce5a6,9,2026-03,0,0,1
+189,4,6,2,2026-04-13,2,640.79,0,0,0,64,clube_tech,2019,100961,208,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,010f73aaba,7,2026-04,0,1,1
+11,4,6,2,2026-05-29,2,520.24,1,0,0,43,clube_tech,2020,43289,791,Garage Águas Claras,Águas Claras,6,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,e30052b477,6,2026-05,0,1,1
+125,3,6,2,2026-11-04,7,574.59,1,0,0,27,clube_tech,2020,71383,459,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,e02d035b61,6,2026-11,0,1,1
+228,3,6,2,2026-02-11,7,585.96,1,0,0,67,clube_tech,2025,47400,848,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,7d87832177,1,2026-02,0,1,1
+155,3,6,2,2026-03-03,22,1376.19,0,0,1,44,padrao,2008,171589,120,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,ac4d9d47cb,18,2026-03,0,0,1
+19,3,6,2,2026-05-18,6,661.46,0,0,1,44,clube_tech,2020,111617,301,Mecânica Taguatinga Pro,Taguatinga,7,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,7672649886,6,2026-05,0,1,1
+105,1,6,2,2026-10-30,20,1520.25,0,1,1,24,padrao,2014,179717,126,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,e7f698be3f,12,2026-10,0,0,1
+97,1,6,2,2026-06-06,16,657.01,1,0,0,42,clube_tech,2018,81668,201,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,4d86e863d3,8,2026-06,0,1,1
+78,1,6,2,2026-05-23,10,501.98,1,0,0,44,padrao,2023,15636,614,Auto Center Asa Norte,Asa Norte,8,pro,Diagnóstico Elétrico,Corretiva,410.0,Site Web,6f31937da6,3,2026-05,0,0,1
+122,7,6,2,2026-09-20,3,1368.47,0,3,0,40,padrao,2011,144376,39,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Site Web,9e9c478784,15,2026-09,0,0,0
+149,7,6,2,2026-10-31,7,988.075,1,0,0,44,clube_tech,2025,61497,751,Oficina Ceilândia Motors,Ceilândia,3,basico,Diagnóstico Elétrico,Corretiva,410.0,Site Web,eeb32ec945,1,2026-10,0,1,0
+207,6,1,2,2026-01-24,11,780.48,0,0,0,33,clube_tech,2024,56623,665,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,Site Web,a819a9ee43,2,2026-01,1,1,0
+16,6,1,2,2026-01-26,1,805.51,0,0,0,61,clube_tech,2022,51567,718,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,Site Web,1efb10d9ba,4,2026-01,1,1,0
+110,6,1,2,2026-03-10,3,788.58,0,0,0,24,clube_tech,2019,71500,595,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,Site Web,e21db13953,7,2026-03,1,1,0
+178,6,1,2,2026-05-06,6,737.12,0,0,0,67,clube_tech,2021,24175,901,Centro Automotivo Gama,Gama,4,basico,Revisão Geral,Preventiva,680.0,Site Web,c7d5e00b12,5,2026-05,1,1,0
+47,2,1,2,2026-06-14,9,672.55,1,1,0,66,clube_tech,2023,33545,635,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,18fed1bc82,3,2026-06,1,1,1
+209,2,1,2,2026-10-18,3,640.59,1,1,0,37,clube_tech,2024,17319,474,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,8a5ae356db,2,2026-10,1,1,1
+159,2,1,2,2026-11-28,7,613.26,0,1,1,47,clube_tech,2021,19973,835,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,2228f0b3a9,5,2026-11,1,1,1
+73,2,1,2,2026-02-01,2,648.14,1,0,0,39,clube_tech,2026,58318,626,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,68affbd879,0,2026-02,1,1,1
+80,2,1,2,2026-03-01,6,811.07,1,0,0,22,clube_tech,2021,65932,654,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,2d12f5d8aa,5,2026-03,1,1,1
+185,2,1,2,2026-10-05,1,842.4,1,1,0,65,clube_tech,2021,66771,791,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,d6b92420f5,5,2026-10,1,1,1
+215,2,1,2,2026-02-14,8,805.51,1,0,0,52,padrao,2019,96571,282,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,053b9f6513,7,2026-02,1,0,1
+160,2,1,2,2026-12-07,16,1302.75,0,4,1,48,padrao,2015,81368,307,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,38c83f05e7,11,2026-12,1,0,1
+39,2,1,2,2026-06-19,12,916.89,0,0,1,60,clube_tech,2021,104031,330,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,a81cc8bc47,5,2026-06,1,1,1
+204,2,1,2,2026-12-18,20,1539.85,0,4,1,24,padrao,2009,129020,127,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,b2db317f42,17,2026-12,1,0,1
+203,2,1,2,2026-04-27,1,865.08,1,0,0,64,clube_tech,2026,67337,474,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,92c125ffd3,0,2026-04,1,1,1
+192,2,1,2,2026-06-16,9,1860.19,0,0,1,38,padrao,2012,173411,106,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,5ca9658b36,14,2026-06,1,0,1
+58,2,1,2,2026-12-19,10,787.61,1,2,0,62,clube_tech,2025,64224,836,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,d7f14b4330,1,2026-12,1,1,1
+247,2,1,2,2026-06-11,7,1161.07,1,0,0,55,padrao,2021,52314,347,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,bdcb20177c,5,2026-06,1,0,1
+134,2,1,2,2026-08-05,9,1134.07,1,0,1,35,padrao,2020,71965,581,Oficina Plano Piloto,Asa Sul,6,pro,Revisão Geral,Preventiva,680.0,Site Web,f9585bb908,6,2026-08,1,0,1
+77,8,1,2,2026-09-23,16,1213.95,0,1,0,38,padrao,2012,104860,121,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Site Web,d34a2697a9,14,2026-09,1,0,0
+228,8,1,2,2026-06-08,5,759.81,0,0,1,67,clube_tech,2025,47400,848,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Site Web,7d87832177,1,2026-06,1,1,0
+203,8,1,2,2026-09-02,6,833.07,0,0,0,64,clube_tech,2026,67337,474,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Site Web,92c125ffd3,0,2026-09,1,1,0
+71,8,1,2,2026-08-21,20,1861.27,1,0,0,26,padrao,2016,160545,75,PitStop Sobradinho,Sobradinho,3,basico,Revisão Geral,Preventiva,680.0,Site Web,d1a77cc3e2,10,2026-08,1,0,0
+119,4,1,2,2026-07-10,12,1858.77,0,0,1,27,padrao,2013,179471,198,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,2ae1db056b,13,2026-07,1,0,1
+1,4,1,2,2026-03-15,6,558.0,1,0,0,42,clube_tech,2026,18102,610,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,8581dcbd5d,0,2026-03,1,1,1
+245,4,1,2,2026-08-25,6,622.95,1,0,0,49,clube_tech,2023,33452,530,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,eca8adc646,3,2026-08,1,1,1
+210,4,1,2,2026-02-27,7,1109.56,1,0,0,33,padrao,2025,72986,859,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,1e4a06d425,1,2026-02,1,0,1
+7,4,1,2,2026-09-20,1,770.4,1,0,0,47,clube_tech,2021,62993,858,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,3eda9a6310,5,2026-09,1,1,1
+84,4,1,2,2026-12-30,6,1257.9,1,1,0,65,padrao,2023,72381,671,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,d992be54e0,3,2026-12,1,0,1
+102,4,1,2,2026-05-28,7,979.02,0,0,1,36,padrao,2020,45055,393,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,d644312159,6,2026-05,1,0,1
+109,4,1,2,2026-07-24,1,680.66,1,0,0,38,clube_tech,2023,56243,474,Garage Águas Claras,Águas Claras,6,pro,Revisão Geral,Preventiva,680.0,Site Web,3ede127192,3,2026-07,1,1,1
+136,5,1,2,2026-05-26,5,601.16,0,0,0,35,clube_tech,2026,23954,574,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Site Web,bed898058c,0,2026-05,1,1,0
+118,5,1,2,2026-02-18,9,720.43,0,0,0,23,clube_tech,2022,26043,524,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Site Web,6407d06076,4,2026-02,1,1,0
+133,5,1,2,2026-09-10,7,603.65,0,0,1,51,clube_tech,2021,33204,614,Box Guará Express,Guará,4,basico,Revisão Geral,Preventiva,680.0,Site Web,1634502348,5,2026-09,1,1,0
+6,3,1,2,2026-06-25,7,748.47,1,0,0,64,clube_tech,2024,52111,488,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,4dcc5bb427,2,2026-06,1,1,1
+182,3,1,2,2026-09-26,1,718.8,1,0,0,22,clube_tech,2025,35236,853,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,ada61cd954,1,2026-09,1,1,1
+67,3,1,2,2026-09-08,4,571.84,0,0,0,47,clube_tech,2026,31129,765,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,a9be7f4791,0,2026-09,1,1,1
+236,3,1,2,2026-05-05,17,829.62,1,1,1,44,clube_tech,2014,91600,278,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,01aba78b35,12,2026-05,1,1,1
+153,3,1,2,2026-05-14,3,833.66,1,0,0,49,clube_tech,2025,56409,842,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,26d214007d,1,2026-05,1,1,1
+88,3,1,2,2026-02-11,9,1118.59,1,0,0,55,padrao,2015,51941,487,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,545558fb45,11,2026-02,1,0,1
+142,3,1,2,2026-07-28,7,1008.21,1,0,0,54,padrao,2023,44154,888,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,f9679947c0,3,2026-07,1,0,1
+100,3,1,2,2026-10-18,5,625.25,1,0,0,43,clube_tech,2025,74519,799,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,41e8723dea,1,2026-10,1,1,1
+11,3,1,2,2026-09-18,8,531.51,1,0,0,43,clube_tech,2020,43289,791,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,e30052b477,6,2026-09,1,1,1
+78,3,1,2,2026-10-07,11,911.8,1,0,0,44,padrao,2023,15636,614,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,6f31937da6,3,2026-10,1,0,1
+217,3,1,2,2026-08-26,8,647.24,1,0,0,55,clube_tech,2021,41866,873,Mecânica Taguatinga Pro,Taguatinga,7,pro,Revisão Geral,Preventiva,680.0,Site Web,b38f097e51,5,2026-08,1,1,1
+40,1,1,2,2026-10-30,6,1329.07,1,1,0,58,padrao,2017,81208,362,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,6aec6b80b2,9,2026-10,1,0,1
+204,1,1,2,2026-10-03,10,1401.71,0,2,1,24,padrao,2009,129020,127,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,b2db317f42,17,2026-10,1,0,1
+93,1,1,2,2026-07-14,22,1459.43,1,0,0,64,padrao,2010,101254,170,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,2a8a69159f,16,2026-07,1,0,1
+7,1,1,2,2026-09-30,4,759.75,0,0,1,47,clube_tech,2021,62993,858,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,3eda9a6310,5,2026-09,1,1,1
+189,1,1,2,2026-03-14,10,886.96,1,0,0,64,clube_tech,2019,100961,208,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,010f73aaba,7,2026-03,1,1,1
+84,1,1,2,2026-08-22,11,1283.24,0,0,1,65,padrao,2023,72381,671,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,d992be54e0,3,2026-08,1,0,1
+217,1,1,2,2026-07-21,8,784.55,1,0,0,55,clube_tech,2021,41866,873,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,b38f097e51,5,2026-07,1,1,1
+173,1,1,2,2026-07-04,13,1196.32,0,0,0,54,padrao,2020,71399,357,Auto Center Asa Norte,Asa Norte,8,pro,Revisão Geral,Preventiva,680.0,Site Web,1c497bb471,6,2026-07,1,0,1
+199,7,1,2,2026-04-01,8,1495.46,0,1,1,55,padrao,2014,118150,171,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Site Web,d5bc5c6899,12,2026-04,1,0,0
+148,7,1,2,2026-04-24,10,1157.14,0,0,1,57,padrao,2015,59153,217,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Site Web,b47ea48c60,11,2026-04,1,0,0
+60,7,1,2,2026-10-02,8,724.81,0,0,0,65,clube_tech,2023,34700,766,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Site Web,f92a664f8a,3,2026-10,1,1,0
+22,7,1,2,2026-05-02,2,867.51,1,1,1,26,clube_tech,2024,68156,696,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Site Web,c261a6e521,2,2026-05,1,1,0
+152,7,1,2,2026-08-04,7,1226.7,0,0,1,26,padrao,2026,65028,777,Oficina Ceilândia Motors,Ceilândia,3,basico,Revisão Geral,Preventiva,680.0,Site Web,38519ef38f,0,2026-08,1,0,0
+85,6,5,2,2026-01-23,2,218.07,0,0,0,38,clube_tech,2026,31198,752,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,f68ce0f3bf,0,2026-01,1,1,0
+14,6,5,2,2026-09-04,7,279.18,0,2,0,65,clube_tech,2023,33606,645,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,60936fd833,3,2026-09,1,1,0
+3,6,5,2,2026-11-10,15,722.31,0,1,0,61,padrao,2019,81631,293,Centro Automotivo Gama,Gama,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,2ec8cff73b,7,2026-11,1,0,0
+196,2,5,2,2026-08-13,7,234.51,0,0,1,67,clube_tech,2026,32609,759,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,fe8aa843db,0,2026-08,1,1,1
+61,2,5,2,2026-03-08,1,209.91,1,0,0,37,clube_tech,2024,39860,652,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,a0b2987355,2,2026-03,1,1,1
+126,2,5,2,2026-10-10,7,634.31,0,0,0,31,padrao,2017,84809,192,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,885947d690,9,2026-10,1,0,1
+11,2,5,2,2026-05-15,3,289.07,1,0,0,43,clube_tech,2020,43289,791,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,e30052b477,6,2026-05,1,1,1
+50,2,5,2,2026-10-03,11,253.3,1,1,0,31,clube_tech,2020,47307,850,Oficina Plano Piloto,Asa Sul,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,54896669ae,6,2026-10,1,1,1
+83,8,5,2,2026-06-06,4,347.55,0,0,1,24,clube_tech,2021,44049,717,PitStop Sobradinho,Sobradinho,3,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,1b14ad6348,5,2026-06,1,1,0
+72,4,5,2,2026-02-22,1,214.46,1,1,0,66,padrao,2023,13015,738,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,cfea95be9e,3,2026-02,1,0,1
+164,4,5,2,2026-10-03,4,442.89,1,0,0,28,clube_tech,2014,91163,356,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,5ed59b601b,12,2026-10,1,1,1
+196,4,5,2,2026-08-29,6,257.8,1,1,0,67,clube_tech,2026,32609,759,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,fe8aa843db,0,2026-08,1,1,1
+16,4,5,2,2026-08-03,7,256.11,1,0,0,61,clube_tech,2022,51567,718,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,1efb10d9ba,4,2026-08,1,1,1
+156,4,5,2,2026-10-03,11,509.9,1,0,0,67,padrao,2022,70549,920,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,05db01516d,4,2026-10,1,0,1
+49,4,5,2,2026-07-28,8,611.36,0,0,0,64,padrao,2016,51801,418,Garage Águas Claras,Águas Claras,6,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,96fcc05513,10,2026-07,1,0,1
+202,5,5,2,2026-10-01,5,358.42,0,1,0,30,clube_tech,2019,47111,466,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,4a33ac1061,7,2026-10,1,1,0
+107,5,5,2,2026-02-02,9,721.26,0,0,0,36,padrao,2021,83518,207,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,45b81ee86e,5,2026-02,1,0,0
+180,5,5,2,2026-08-15,6,522.67,0,0,1,54,clube_tech,2025,72500,596,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,644dce1ac0,1,2026-08,1,1,0
+102,5,5,2,2026-12-14,16,449.46,0,2,1,36,padrao,2020,45055,393,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,d644312159,6,2026-12,1,0,0
+244,5,5,2,2026-07-21,1,254.35,0,0,0,39,clube_tech,2024,52996,765,Box Guará Express,Guará,4,basico,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,528303241b,2,2026-07,1,1,0
+246,3,5,2,2026-09-05,24,596.59,0,1,1,66,clube_tech,2010,114129,86,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,87f336cee9,16,2026-09,1,1,1
+123,3,5,2,2026-02-07,5,242.48,1,0,0,22,clube_tech,2020,24941,769,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,94e38467a5,6,2026-02,1,1,1
+31,3,5,2,2026-02-23,14,966.59,1,0,0,53,padrao,2016,111387,331,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,7aed4f7c9c,10,2026-02,1,0,1
+181,3,5,2,2026-07-02,1,283.34,1,0,0,40,clube_tech,2022,62460,637,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,c2932a4ac9,4,2026-07,1,1,1
+172,3,5,2,2026-04-11,2,512.13,1,0,0,53,padrao,2020,46249,916,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,70b032e1be,6,2026-04,1,0,1
+230,3,5,2,2026-06-19,6,835.15,1,0,0,64,padrao,2017,82573,474,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,bc9750b30d,9,2026-06,1,0,1
+191,3,5,2,2026-06-26,9,489.9,1,0,0,42,padrao,2020,50243,490,Mecânica Taguatinga Pro,Taguatinga,7,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,56493125ee,6,2026-06,1,0,1
+199,1,5,2,2026-07-30,3,862.71,0,2,1,55,padrao,2014,118150,171,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,d5bc5c6899,12,2026-07,1,0,1
+66,1,5,2,2026-08-11,14,653.62,1,0,0,45,padrao,2017,74703,301,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,3cca896f2f,9,2026-08,1,0,1
+27,1,5,2,2026-10-08,1,289.89,1,1,1,31,clube_tech,2024,44580,549,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,a890a869f3,2,2026-10,1,1,1
+222,1,5,2,2026-04-02,4,500.1,0,1,1,60,padrao,2019,61371,208,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,243cd25ac5,7,2026-04,1,0,1
+148,1,5,2,2026-01-22,14,566.85,1,0,0,57,padrao,2015,59153,217,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,b47ea48c60,11,2026-01,1,0,1
+132,1,5,2,2026-07-21,1,604.84,0,0,0,29,padrao,2021,53832,678,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,773f6e9daa,5,2026-07,1,0,1
+17,1,5,2,2026-08-05,5,322.73,1,1,0,63,padrao,2024,38258,594,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,59a67042b1,2,2026-08,1,0,1
+29,1,5,2,2026-06-09,14,631.31,1,2,0,22,padrao,2021,54540,183,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,039102c2dd,5,2026-06,1,0,1
+28,1,5,2,2026-05-30,9,438.86,0,2,0,52,clube_tech,2015,68289,326,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,2594208571,11,2026-05,1,1,1
+239,1,5,2,2026-06-03,9,360.79,1,0,0,46,clube_tech,2014,79701,277,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,2750be3f14,12,2026-06,1,1,1
+55,1,5,2,2026-08-28,3,557.86,0,0,1,65,padrao,2019,71790,270,Auto Center Asa Norte,Asa Norte,8,pro,Alinhamento e Balanceamento,Preventiva,190.0,Site Web,95da882b65,7,2026-08,1,0,1
+163,6,3,2,2026-06-21,5,1093.01,0,1,0,64,padrao,2019,64097,335,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,Site Web,03785e5b83,7,2026-06,0,0,0
+130,6,3,2,2026-07-11,10,1133.41,0,0,0,32,padrao,2014,110441,255,Centro Automotivo Gama,Gama,4,basico,Freios,Corretiva,520.0,Site Web,f6d944fbd0,12,2026-07,0,0,0
+9,2,3,2,2026-04-29,6,1403.31,1,0,0,67,padrao,2021,100766,322,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,d4a566aeed,5,2026-04,0,0,1
+242,2,3,2,2026-01-31,8,1529.17,0,0,1,61,padrao,2016,159772,158,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,88e0c74861,10,2026-01,0,0,1
+249,2,3,2,2026-04-22,20,1447.34,0,0,1,48,padrao,2013,148947,26,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,3b1bbb8b0f,13,2026-04,0,0,1
+18,2,3,2,2026-02-19,6,1164.73,0,0,1,40,padrao,2017,70945,408,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,c951cefa00,9,2026-02,0,0,1
+212,2,3,2,2026-08-05,17,836.81,1,0,0,38,padrao,2020,70945,265,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,086c5634ec,6,2026-08,0,0,1
+192,2,3,2,2026-09-03,12,1652.31,1,1,1,38,padrao,2012,173411,106,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,5ca9658b36,14,2026-09,0,0,1
+116,2,3,2,2026-04-30,23,1189.21,0,0,1,45,padrao,2014,108046,150,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,bd96bffa6d,12,2026-04,0,0,1
+227,2,3,2,2026-05-29,18,1453.9,0,0,0,25,padrao,2009,135600,195,Oficina Plano Piloto,Asa Sul,6,pro,Freios,Corretiva,520.0,Site Web,a4ca987dd2,17,2026-05,0,0,1
+25,8,3,2,2026-01-13,3,824.33,0,0,1,51,clube_tech,2019,105403,383,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Site Web,ca6b2e6f11,7,2026-01,0,1,0
+88,8,3,2,2026-10-02,15,706.29,0,0,1,55,padrao,2015,51941,487,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Site Web,545558fb45,11,2026-10,0,0,0
+26,8,3,2,2026-10-07,17,878.43,0,0,1,47,clube_tech,2012,157752,120,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Site Web,827e5b9211,14,2026-10,0,1,0
+39,8,3,2,2026-08-02,5,716.96,0,1,0,60,clube_tech,2021,104031,330,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Site Web,a81cc8bc47,5,2026-08,0,1,0
+245,8,3,2,2026-12-22,2,591.66,0,0,0,49,clube_tech,2023,33452,530,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Site Web,eca8adc646,3,2026-12,0,1,0
+32,8,3,2,2026-12-30,1,514.31,0,0,0,56,clube_tech,2022,38144,866,PitStop Sobradinho,Sobradinho,3,basico,Freios,Corretiva,520.0,Site Web,567710650a,4,2026-12,0,1,0
+98,4,3,2,2026-01-08,11,458.33,1,0,0,22,clube_tech,2018,70945,225,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,Site Web,56408b47a2,8,2026-01,0,1,1
+231,4,3,2,2026-09-25,5,1312.57,1,1,1,67,padrao,2015,124757,96,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,Site Web,bf73efd016,11,2026-09,0,0,1
+183,4,3,2,2026-06-10,9,1664.86,1,1,1,23,padrao,2010,171918,159,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,Site Web,73b8df7eb8,16,2026-06,0,0,1
+175,4,3,2,2026-02-19,14,740.66,0,0,1,44,clube_tech,2016,108230,233,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,Site Web,44b37098de,10,2026-02,0,1,1
+151,4,3,2,2026-06-08,3,1396.3,1,0,0,54,padrao,2015,122306,119,Garage Águas Claras,Águas Claras,6,pro,Freios,Corretiva,520.0,Site Web,dcb3217ff9,11,2026-06,0,0,1
+203,5,3,2,2026-03-09,2,725.33,0,0,0,64,clube_tech,2026,67337,474,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Site Web,92c125ffd3,0,2026-03,0,1,0
+239,5,3,2,2026-08-08,4,721.43,0,0,0,46,clube_tech,2014,79701,277,Box Guará Express,Guará,4,basico,Freios,Corretiva,520.0,Site Web,2750be3f14,12,2026-08,0,1,0
+198,3,3,2,2026-01-14,4,1226.88,0,0,1,32,padrao,2011,119762,58,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Site Web,875b7c6208,15,2026-01,0,0,1
+187,3,3,2,2026-02-05,10,1211.73,1,0,0,44,padrao,2008,123529,134,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Site Web,8f3d9ba6b2,18,2026-02,0,0,1
+8,3,3,2,2026-03-29,17,1630.91,0,1,1,28,padrao,2016,165316,39,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Site Web,826bc1d9e2,10,2026-03,0,0,1
+218,3,3,2,2026-02-12,8,922.21,1,0,0,44,padrao,2017,85998,194,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Site Web,b058e14c83,9,2026-02,0,0,1
+70,3,3,2,2026-05-12,23,1519.49,1,0,1,49,padrao,2010,140445,101,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Site Web,475ba6da16,16,2026-05,0,0,1
+49,3,3,2,2026-03-26,7,896.72,1,0,0,64,padrao,2016,51801,418,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Site Web,96fcc05513,10,2026-03,0,0,1
+42,3,3,2,2026-05-24,4,816.56,1,0,0,41,padrao,2021,45728,366,Mecânica Taguatinga Pro,Taguatinga,7,pro,Freios,Corretiva,520.0,Site Web,eecfefad3a,5,2026-05,0,0,1
+15,1,3,2,2026-04-04,10,822.75,1,1,0,53,padrao,2022,44093,496,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,Site Web,ec1a88d567,4,2026-04,0,0,1
+25,1,3,2,2026-01-14,2,818.01,1,1,0,51,clube_tech,2019,105403,383,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,Site Web,ca6b2e6f11,7,2026-01,0,1,1
+155,1,3,2,2026-07-08,5,1770.44,0,1,1,44,padrao,2008,171589,120,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,Site Web,ac4d9d47cb,18,2026-07,0,0,1
+56,1,3,2,2026-08-22,8,1196.16,1,0,0,40,padrao,2014,110485,214,Auto Center Asa Norte,Asa Norte,8,pro,Freios,Corretiva,520.0,Site Web,2a67b5348b,12,2026-08,0,0,1
+156,7,3,2,2026-08-17,9,997.4,0,0,0,67,padrao,2022,70549,920,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Site Web,05db01516d,4,2026-08,0,0,0
+192,7,3,2,2026-10-21,4,1541.84,0,2,0,38,padrao,2012,173411,106,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Site Web,5ca9658b36,14,2026-10,0,0,0
+92,7,3,2,2026-09-06,5,819.52,0,2,0,55,padrao,2019,59388,384,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Site Web,2f8e41dd21,7,2026-09,0,0,0
+42,7,3,2,2026-11-29,9,658.84,0,0,0,41,padrao,2021,45728,366,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Site Web,eecfefad3a,5,2026-11,0,0,0
+237,7,3,2,2026-07-03,7,589.47,0,0,0,63,clube_tech,2021,72081,787,Oficina Ceilândia Motors,Ceilândia,3,basico,Freios,Corretiva,520.0,Site Web,8a64c405b7,5,2026-07,0,1,0
+131,6,2,2,2026-11-25,5,867.03,1,1,1,22,padrao,2021,81159,239,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,f92b49573f,5,2026-11,1,0,0
+206,6,2,2,2026-12-27,4,362.41,0,0,1,38,clube_tech,2020,48408,760,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,35a54ae969,6,2026-12,1,1,0
+214,6,2,2,2026-06-10,11,423.44,0,1,0,29,clube_tech,2020,53786,664,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,a962bd3abe,6,2026-06,1,1,0
+228,6,2,2,2026-06-02,7,392.86,0,0,0,67,clube_tech,2025,47400,848,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,7d87832177,1,2026-06,1,1,0
+45,6,2,2,2026-03-01,3,303.81,0,0,0,26,clube_tech,2021,49259,474,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,e3208b078c,5,2026-03,1,1,0
+111,6,2,2,2026-12-03,7,301.62,0,2,0,43,clube_tech,2020,24910,713,Centro Automotivo Gama,Gama,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,15eba27200,6,2026-12,1,1,0
+174,2,2,2,2026-07-12,10,728.71,1,2,0,29,padrao,2019,57368,696,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,26f700c1f0,7,2026-07,1,0,1
+223,2,2,2,2026-11-29,5,347.52,1,1,0,50,clube_tech,2024,20436,685,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,164fbb9dd6,2,2026-11,1,1,1
+166,2,2,2,2026-01-29,6,925.14,1,0,0,28,padrao,2008,96759,160,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,8f29f0ab72,18,2026-01,1,0,1
+76,2,2,2,2026-11-18,4,824.83,1,2,0,22,padrao,2018,85943,490,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,c914c07aad,8,2026-11,1,0,1
+39,2,2,2,2026-12-22,13,479.66,0,1,0,60,clube_tech,2021,104031,330,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,a81cc8bc47,5,2026-12,1,1,1
+168,2,2,2,2026-05-04,6,313.13,0,0,0,66,clube_tech,2023,36861,593,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,70b95bf325,3,2026-05,1,1,1
+139,2,2,2,2026-03-17,2,373.77,1,0,0,27,clube_tech,2024,39202,840,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,e50cb8ed1d,2,2026-03,1,1,1
+34,2,2,2,2026-06-12,11,962.82,0,0,1,61,padrao,2009,122350,100,Oficina Plano Piloto,Asa Sul,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,2cdae2a1d8,17,2026-06,1,0,1
+174,8,2,2,2026-06-25,3,665.69,0,2,0,29,padrao,2019,57368,696,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,26f700c1f0,7,2026-06,1,0,0
+6,8,2,2,2026-09-26,3,472.29,0,0,0,64,clube_tech,2024,52111,488,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,4dcc5bb427,2,2026-09,1,1,0
+5,8,2,2,2026-01-21,1,338.09,0,0,0,23,clube_tech,2020,12784,553,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,9562aa73ee,6,2026-01,1,1,0
+185,8,2,2,2026-02-11,9,456.8,0,0,1,65,clube_tech,2021,66771,791,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,d6b92420f5,5,2026-02,1,1,0
+224,8,2,2,2026-03-23,2,295.84,1,0,0,65,clube_tech,2025,22616,715,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,f25b073db1,1,2026-03,1,1,0
+146,8,2,2,2026-10-01,7,488.75,0,0,0,50,clube_tech,2026,72572,496,PitStop Sobradinho,Sobradinho,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,e3c99ae5e8,0,2026-10,1,1,0
+72,4,2,2,2026-10-29,4,500.28,1,1,0,66,padrao,2023,13015,738,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,cfea95be9e,3,2026-10,1,0,1
+62,4,2,2,2026-04-01,6,655.77,1,0,0,57,padrao,2021,42354,469,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,381296fa73,5,2026-04,1,0,1
+15,4,2,2,2026-02-16,4,543.19,1,1,0,53,padrao,2022,44093,496,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,ec1a88d567,4,2026-02,1,0,1
+27,4,2,2,2026-01-17,8,415.07,0,0,1,31,clube_tech,2024,44580,549,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,a890a869f3,2,2026-01,1,1,1
+45,4,2,2,2026-08-08,9,308.48,1,1,0,26,clube_tech,2021,49259,474,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,e3208b078c,5,2026-08,1,1,1
+203,4,2,2,2026-09-23,8,450.11,1,0,0,64,clube_tech,2026,67337,474,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,92c125ffd3,0,2026-09,1,1,1
+181,4,2,2,2026-06-11,10,461.71,1,0,0,40,clube_tech,2022,62460,637,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,c2932a4ac9,4,2026-06,1,1,1
+234,4,2,2,2026-04-05,7,461.71,0,0,1,31,padrao,2016,106665,492,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,5354a8a8ce,10,2026-04,1,0,1
+112,4,2,2,2026-10-09,10,401.79,1,0,0,65,clube_tech,2021,27913,874,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,2843bb26ed,5,2026-10,1,1,1
+191,4,2,2,2026-08-03,5,656.15,1,0,0,42,padrao,2020,50243,490,Garage Águas Claras,Águas Claras,6,pro,Troca de Óleo,Preventiva,260.0,Site Web,56493125ee,6,2026-08,1,0,1
+190,5,2,2,2026-07-14,1,383.52,0,0,0,44,clube_tech,2019,28458,775,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,617eafb9d3,7,2026-07,1,1,0
+106,5,2,2,2026-02-08,1,350.28,0,0,1,66,clube_tech,2020,52441,743,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,c9c1328f7b,6,2026-02,1,1,0
+153,5,2,2,2026-08-11,4,392.47,0,0,0,49,clube_tech,2025,56409,842,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,26d214007d,1,2026-08,1,1,0
+14,5,2,2,2026-04-23,11,335.86,1,1,0,65,clube_tech,2023,33606,645,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,60936fd833,3,2026-04,1,1,0
+204,5,2,2,2026-12-01,19,1045.53,0,4,0,24,padrao,2009,129020,127,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,b2db317f42,17,2026-12,1,0,0
+139,5,2,2,2026-03-25,9,191.98,0,0,1,27,clube_tech,2024,39202,840,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,e50cb8ed1d,2,2026-03,1,1,0
+92,5,2,2,2026-05-16,16,732.45,0,0,1,55,padrao,2019,59388,384,Box Guará Express,Guará,4,basico,Troca de Óleo,Preventiva,260.0,Site Web,2f8e41dd21,7,2026-05,1,0,0
+1,3,2,2,2026-12-29,10,197.23,1,2,0,42,clube_tech,2026,18102,610,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,Site Web,8581dcbd5d,0,2026-12,1,1,1
+170,3,2,2,2026-03-04,17,598.07,0,0,1,49,padrao,2014,71737,401,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,Site Web,5722d6d02c,12,2026-03,1,0,1
+208,3,2,2,2026-03-05,15,565.36,0,0,1,52,padrao,2018,56344,394,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,Site Web,2787305f79,8,2026-03,1,0,1
+104,3,2,2,2026-08-05,2,533.81,1,1,0,47,padrao,2019,60034,491,Mecânica Taguatinga Pro,Taguatinga,7,pro,Troca de Óleo,Preventiva,260.0,Site Web,2d325c7df9,7,2026-08,1,0,1
+174,1,2,2,2026-10-03,7,709.28,0,2,1,29,padrao,2019,57368,696,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,26f700c1f0,7,2026-10,1,0,1
+136,1,2,2,2026-07-07,3,199.15,1,0,0,35,clube_tech,2026,23954,574,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,bed898058c,0,2026-07,1,1,1
+156,1,2,2,2026-02-15,6,698.86,1,0,0,67,padrao,2022,70549,920,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,05db01516d,4,2026-02,1,0,1
+245,1,2,2,2026-02-25,6,357.66,1,0,0,49,clube_tech,2023,33452,530,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,eca8adc646,3,2026-02,1,1,1
+165,1,2,2,2026-08-07,6,228.18,1,1,0,43,clube_tech,2022,70945,638,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,d17d97f62c,4,2026-08,1,1,1
+224,1,2,2,2026-05-05,10,258.94,1,0,0,65,clube_tech,2025,22616,715,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,f25b073db1,1,2026-05,1,1,1
+126,1,2,2,2026-03-31,11,801.81,1,0,0,31,padrao,2017,84809,192,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,885947d690,9,2026-03,1,0,1
+58,1,2,2,2026-12-05,6,445.33,0,1,1,62,clube_tech,2025,64224,836,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,d7f14b4330,1,2026-12,1,1,1
+87,1,2,2,2026-05-27,17,1093.99,1,0,1,60,padrao,2019,110215,431,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,e069a7364a,7,2026-05,1,0,1
+217,1,2,2,2026-05-31,10,342.68,1,0,0,55,clube_tech,2021,41866,873,Auto Center Asa Norte,Asa Norte,8,pro,Troca de Óleo,Preventiva,260.0,Site Web,b38f097e51,5,2026-05,1,1,1
+222,7,2,2,2026-05-08,3,728.88,0,2,0,60,padrao,2019,61371,208,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,243cd25ac5,7,2026-05,1,0,0
+203,7,2,2,2026-06-12,4,440.75,0,0,0,64,clube_tech,2026,67337,474,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,92c125ffd3,0,2026-06,1,1,0
+84,7,2,2,2026-10-27,11,794.25,0,1,0,65,padrao,2023,72381,671,Oficina Ceilândia Motors,Ceilândia,3,basico,Troca de Óleo,Preventiva,260.0,Site Web,d992be54e0,3,2026-10,1,0,0

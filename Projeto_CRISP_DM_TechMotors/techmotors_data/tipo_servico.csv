@@ -1,0 +1,7 @@
+idTipoServico,tipoServico,categoriaManutencao,valorBase
+1,Revisão Geral,Preventiva,680.0
+2,Troca de Óleo,Preventiva,260.0
+3,Freios,Corretiva,520.0
+4,Suspensão,Corretiva,890.0
+5,Alinhamento e Balanceamento,Preventiva,190.0
+6,Diagnóstico Elétrico,Corretiva,410.0
